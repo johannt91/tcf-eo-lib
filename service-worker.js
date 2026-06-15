@@ -1,4 +1,4 @@
-const CACHE_NAME = "tcf-practice-v1";
+const CACHE_NAME = "tcf-practice-v2";
 
 const FILES_TO_CACHE = [
   "./",
@@ -11,7 +11,10 @@ const FILES_TO_CACHE = [
   "./environnement.json",
   "./famille.json",
   "./sante.json",
-  "./technologie.json"
+  "./technologie.json",
+  "./styles.css",
+  "./icon-192.png",
+  "./icon-512.png",
 ];
 
 self.addEventListener("install", (event) => {
