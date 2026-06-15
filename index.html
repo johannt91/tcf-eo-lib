@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>TCF Random Questions</title>
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="icon-192.png" />
+    <link rel="" href="styles.css" />
+  </head>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./service-worker.js");
+    }
+  </script>
+  <body>
+    <h1>TCF Random Question Practice</h1>
+
+    <label for="topicSelect">Topic:</label>
+
+    <select id="topicSelect">
+      <option value="culture">Culture</option>
+      <option value="economie">Économie</option>
+      <option value="education">Éducation</option>
+      <option value="environnement">Environnement</option>
+      <option value="famille">Famille</option>
+      <option value="sante">Santé</option>
+      <option value="technologie">Technologie</option>
+    </select>
+
+    <button id="loadBtn">Load Topic</button>
+    <button id="randomBtn">Random Question</button>
+
+    <div class="card">
+      <p id="status" class="status">Select a topic and click "Load Topic".</p>
+
+      <div id="question" class="question"></div>
+
+      <div class="controls">
+        <button id="correctBtn" class="success">✅ I Answered This Well</button>
+
+        <button id="incorrectBtn" class="danger">❌ Need More Practice</button>
+
+        <button id="resetBtn" class="secondary">Reset Progress</button>
+      </div>
+    </div>
+
+    <script src="questions.js"></script>
+  </body>
+</html>

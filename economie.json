@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 1,
+    "question": "Selon vous, devrait-on obliger toutes les personnes pouvant travailler depuis chez elles à pratiquer le télétravail ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 2,
+    "question": "Le développement des achats sur Internet pourrait-il entraîner la disparition des magasins physiques ? Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 3,
+    "question": "Est-il facile de travailler dans un autre pays ? Expliquez pourquoi.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 4,
+    "question": "Le principal facteur de succès professionnel dans sa compagnie est la maîtrise de son métier. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 5,
+    "question": "Faut-il aimer ce que l'on fait pour travailler dans de bonnes conditions ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 6,
+    "question": "D'après vous, qui doit aider les personnes en situation difficile : le gouvernement ou les citoyens ? Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 7,
+    "question": "Selon vous, est-il important qu'une entreprise privilégie le bien-être de ses salariés pour être efficace ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 8,
+    "question": "Est-il facile de travailler dans un autre pays ? Expliquez pourquoi.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 9,
+    "question": "Serait-il simple de trouver un travail si vous installez au Canada ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 10,
+    "question": "Certains pensent que les salaires des sportifs professionnels sont excessives. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 11,
+    "question": "Le télétravail aide à trouver un bon équilibre entre travail et vie privée. Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 12,
+    "question": "Il y a des personnes qui passent presque tout leur temps à travailler. Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 13,
+    "question": "Que recherchent les gens lorsqu'ils choisissent de vivre dans un autre pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 14,
+    "question": "Selon vous, est-ce positif que les personnes âgées restent actives dans le monde du travail ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 15,
+    "question": "Les ONG et les associations sont-elles les seules capables d'aider les personnes pauvres ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 16,
+    "question": "Pourquoi les gens s'intéressent-ils aux voyages en train, en avion ou en bus (selon le contexte local) ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 17,
+    "question": "Les employés sont-ils surtout motivés par leur salaire ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 18,
+    "question": "L'essentiel dans la vie est-il de trouver du bonheur au travail ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 19,
+    "question": "Obtenir un emploi quand on est jeune peut poser plus de difficultés. Êtes-vous d'accord ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 20,
+    "question": "À votre avis, est-il préférable que tous les employés d'une entreprise gagnent le même salaire ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 21,
+    "question": "À votre avis, quelles raisons peuvent amener quelqu'un à exercer un emploi à l'étranger ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 22,
+    "question": "Faut-il développer encore plus le secteur du tourisme dans votre pays ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 23,
+    "question": "Que recherchent les gens lorsqu'ils choisissent de vivre dans un autre pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 24,
+    "question": "Faut-il réduire le temps de travail pour vivre plus pleinement ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 25,
+    "question": "Obtenir un emploi quand on est jeune peut poser plus de difficultés. Êtes-vous d'accord ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 26,
+    "question": "S'installer à l'étranger pour travailler ne présente pas de difficultés. Êtes-vous d'accord ? Expliquez pourquoi.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 27,
+    "question": "Les entreprises devraient-elles réduire le télétravail pour leurs salariés ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 28,
+    "question": "Pensez-vous qu'il faille maîtriser son métier pour progresser dans la hiérarchie d'une entreprise ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 29,
+    "question": "Les métiers les plus difficiles devraient-ils être mieux payés ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 30,
+    "question": "Est-il facile de travailler dans un autre pays ? Expliquez pourquoi.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 31,
+    "question": "Le salaire est-il le facteur principal dans un emploi ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 32,
+    "question": "Le tourisme permet-il à un pays de se développer et de progresser économiquement ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 33,
+    "question": "Pensez-vous que le fait de résider dans plusieurs pays puisse améliorer les perspectives professionnelles ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 34,
+    "question": "De quelle manière les entreprises peuvent-elles faciliter l'intégration des nouveaux employés ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 35,
+    "question": "Pourquoi les gens s'intéressent-ils aux voyages en train, en avion ou en bus (selon le contexte local) ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 36,
+    "question": "Les entreprises devraient-elles réduire le télétravail pour leurs salariés ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 37,
+    "question": "À l'avenir, grâce aux nouvelles technologies, le travail ne sera plus nécessaire. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 38,
+    "question": "L'essentiel dans la vie est-il de trouver du bonheur au travail ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 39,
+    "question": "Est-il facile de travailler dans un autre pays ? Expliquez pourquoi.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 40,
+    "question": "Que recherchent les gens lorsqu'ils choisissent de vivre dans un autre pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 41,
+    "question": "Réussir dans sa vie professionnelle exige-t-il de passer une expérience à l'étranger ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 42,
+    "question": "Pensez-vous qu'il faut toujours respecter les instructions donnés par son supérieur au travail ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 43,
+    "question": "Pensez-vous que le tourisme puisse favoriser le développement dans tous les pays ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 44,
+    "question": "Les employés sont-ils surtout motivés par leur salaire ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 45,
+    "question": "À votre avis, quelles raisons peuvent amener quelqu'un à exercer un emploi à l'étranger ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 46,
+    "question": "Faut-il développer encore plus le secteur du tourisme dans votre pays ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 47,
+    "question": "Pensez-vous que le fait de résider dans plusieurs pays puisse améliorer les perspectives professionnelles ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 48,
+    "question": "De quelle manière les entreprises peuvent-elles faciliter l'intégration des nouveaux employés ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 49,
+    "question": "Pourquoi est-il important de développer le tourisme dans un pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 50,
+    "question": "Le principal facteur de succès professionnel dans sa compagnie est la maîtrise de son métier. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 51,
+    "question": "Selon vous, est-il important qu'une entreprise privilégie le bien-être de ses salariés pour être efficace ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 52,
+    "question": "Serait-il simple de trouver un travail si vous installez au Canada ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 53,
+    "question": "Certains pensent que les salaires des sportifs professionnels sont excessives. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 54,
+    "question": "Pensez-vous que le tourisme puisse favoriser le développement dans tous les pays ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 55,
+    "question": "Pensez-vous que l'expérience de la vie à l'étranger aide à réussir professionnellement ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 56,
+    "question": "Pourquoi est-il important de développer le tourisme dans un pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 57,
+    "question": "Pensez-vous qu'il faille maîtriser son métier pour progresser dans la hiérarchie d'une entreprise ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 58,
+    "question": "Selon vous, le travail des personnes âgées est-il utile pour la société ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 59,
+    "question": "Est-il indispensable d'aimer son travail pour réussir dans sa vie professionnelle ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 60,
+    "question": "Est-il possible d'avoir un monde sans frontières, sans passeport ni visa ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 61,
+    "question": "Le salaire est-il le facteur principal dans un emploi ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 62,
+    "question": "À votre avis, les immigrés ont-ils un rôle utile dans le développement d'un pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 63,
+    "question": "Selon vous, peut-on commencer un nouveau métier même à un âge avancé ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 64,
+    "question": "Pensez-vous que travailler jusqu'à 70 ans est une bonne idée ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 65,
+    "question": "Le travail des personnes âgées est-il bon pour la société, selon vous ? Expliquez votre réponse.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 66,
+    "question": "Est-ce que le fait d'aimer son métier aide à réussir ? Expliquez.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 67,
+    "question": "Pensez-vous qu'habiter à l'étranger assure le succès professionnel ? Pourquoi ou pourquoi pas ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 68,
+    "question": "Faut-il accompagner les nouveaux employés pour qu'ils s'intègrent plus facilement ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 69,
+    "question": "Pensez-vous qu'il est possible de changer de carrière à tout âge ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 70,
+    "question": "Pensez-vous qu'il est utile d'avoir plusieurs métiers dans une carrière ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 71,
+    "question": "Pensez-vous qu'il est nécessaire de faire de longues études pour bien gagner sa vie ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 72,
+    "question": "Pensez-vous que l'État a des limites dans son contrôle ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 73,
+    "question": "Que pensez-vous de l'idée de travailler jusqu'à 70 ans ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 74,
+    "question": "Pensez-vous que les immigrés contribuent positivement à la richesse d'un pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 75,
+    "question": "Est-il bénéfique de changer plusieurs fois de métier pendant sa carrière ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 76,
+    "question": "Quelles sont les raisons qui poussent un pays à encourager le développement du tourisme ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 77,
+    "question": "Préférez-vous travailler sous la direction d'un homme ou d'une femme ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 78,
+    "question": "Trouver un emploi à l'étranger est souvent considéré comme une démarche facile.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 79,
+    "question": "Pour profiter pleinement de la vie, est-il nécessaire de travailler moins ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 80,
+    "question": "Est-il préférable de vivre en ville ou à la campagne ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 81,
+    "question": "Comment le tourisme participe-t-il à l'économie et au développement d'un pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 82,
+    "question": "Si vous vous installez dans un autre pays, croyez-vous que cela vous offrira plus d'opportunités professionnelles et personnelles ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 83,
+    "question": "Changer de métier est-il réellement envisageable à tout moment de la vie ? Quels sont les défis et les opportunités liés à une reconversion professionnelle ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 84,
+    "question": "Quels sont, selon vous, les principaux objectifs du développement du tourisme dans un pays ? Quels bénéfices peut-il apporter à l'économie et à la culture locale ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 85,
+    "question": "Avez-vous une préférence entre travailler sous la direction d'un homme ou d'une femme ? Expliquez votre point de vue en justifiant votre choix.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 86,
+    "question": "Pour quelle(s) raison(s) voudrait-on développer le tourisme dans un pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 87,
+    "question": "Est-ce que vous préférez travailler sous la responsabilité d'un homme ou d'une femme ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 88,
+    "question": "Travailler jusqu'à 70 ans. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 89,
+    "question": "À votre avis, le salaire est-il le premier facteur pour motiver les salariés d'une entreprise? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 90,
+    "question": "Les immigrés sont une richesse pour le pays d'accueil. Êtes vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 91,
+    "question": "Quelles sont les principales motivations qui incitent les gens à immigrer vers d'autres pays ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 92,
+    "question": "Les transports en commun doivent être gratuits en ville. Est-ce une bonne idée selon vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 93,
+    "question": "Changer de métier est possible à tout âge. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 94,
+    "question": "Dans une entreprise, tout le monde devrait avoir le même salaire. Que pensez-vous de cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 95,
+    "question": "Changer de métier est possible à tout âge. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 96,
+    "question": "Selon vous, quelles sont les trois questions importantes à se poser avant de commencer des démarches d'immigration au Québec? Pourquoi ces trois là ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 97,
+    "question": "Selon vous, quelle est la cause (sociale, humanitaire ou culturelle) la plus prioritaire dans le monde actuel ? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 98,
+    "question": "L'immigration est bénéfique pour les pays d'accueil, qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 99,
+    "question": "Selon vous, quelles sont les trois questions importantes à se poser avant de commencer des démarches d'immigration au Québec? Pourquoi ces trois là ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 100,
+    "question": "Selon vous, quelle est la cause (sociale, humanitaire ou culturelle) la plus prioritaire dans le monde actuel ? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 101,
+    "question": "Pour quelle(s) raison(s) voudrait-on développer le tourisme dans un pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 102,
+    "question": "Est-ce que vous préférez travailler sous la responsabilité d'un homme ou d'une femme ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 103,
+    "question": "L'État ne peut pas tout contrôler : êtes-vous d'accord avec cette affirmation ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 104,
+    "question": "Les employeurs doivent-ils permettre à leurs employés de suivre des formations tout au long de leur vie professionnelle ? Cela est-il bénéfique pour tout le monde ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 105,
+    "question": "Il faut être compétent dans son métier pour progresser dans la hiérarchie d'une entreprise. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 106,
+    "question": "Quel est votre avis sur le télétravail ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 107,
+    "question": "Il y a trop de touristes dans une ville, c'est un problème pour les habitants. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 108,
+    "question": "Les employeurs doivent-ils autoriser la sieste au travail. Que pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 109,
+    "question": "À votre avis, comment un État peut-il faciliter l'intégration des étrangers ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 110,
+    "question": "Selon vous, un monde sans frontière, ni passeport, ni visa est-il possible ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 111,
+    "question": "Une entreprise doit donner la priorité au bien-être de ses employés pour bien fonctionner. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 112,
+    "question": "Pensez-vous que les salaires des sportifs sont exagérés?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 113,
+    "question": "les diplômes sont-ils plus importants que l'expérience ? (il faut avoir de l'expérience pour avoir un emploi ? ).",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 114,
+    "question": "Les musées devraient être gratuits pour tout le monde. Argumentez.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 115,
+    "question": "À votre avis, le salaire est-il le premier facteur pour motiver les salariés d'une entreprise? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 116,
+    "question": "Vivre à l'étranger assure-t-il une réussite dans la vie professionnelle ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 117,
+    "question": "Les entreprises devraient aider les nouveaux employés à bien s'intégrer. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 118,
+    "question": "Les immigrés sont une richesse pour un pays. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 119,
+    "question": "Aimer son travail est important pour bien le faire. Êtes-vous d'accord ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 120,
+    "question": "Pour des raisons d'égalité, certains gouvernements comptent 50% d'hommes et 50% de femmes. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 121,
+    "question": "Certains économistes pensent que les nouvelles technologies vont détruire les emplois. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 122,
+    "question": "Pour gagner beaucoup d'argent, il est indispensable d'avoir fait des études. êtes vous d'accord cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 123,
+    "question": "Prendre la décision de quitter son pays est facile. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 124,
+    "question": "Pour gagner beaucoup d'argent, il est indispensable d'avoir fait des études. êtes vous d'accord cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 125,
+    "question": "Les jeux du hasard, qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 126,
+    "question": "L'immigration est bénéfique pour les pays d'accueil. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 127,
+    "question": "Certains économistes pensent que les nouvelles technologies vont détruire les emplois. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 128,
+    "question": "Selon vous, quel est l'âge idéal pour émigrer ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 129,
+    "question": "Le travail des personnes âgées est-il une bonne chose pour la société ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 130,
+    "question": "La réussite professionnelle dépend du niveau d'étude et du diplôme obtenu. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 131,
+    "question": "Quand quelqu'un quitte son pays pour aller vivre ailleurs, c'est souvent parce qu'il n'a pas d'autre choix. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 132,
+    "question": "De nos jours, il est possible de changer de métier à tout âge. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 133,
+    "question": "Les jeux du hasard, qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 134,
+    "question": "Quelles sont les principales motivations qui incitent les gens à immigrer vers d'autres pays ? Pourqoui ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 135,
+    "question": "Est-ce que vous pensez qu'aujourd'hui on peut vivre sans voiture ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 136,
+    "question": "Travailler jusqu'à 70 ans, Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 137,
+    "question": "Il est facile de partir travailler à l'étranger. Êtes-vous d'accord avec cette affirmation.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 138,
+    "question": "Que pensez-vous du télétravail ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 139,
+    "question": "Quel est le plus important : le diplôme ou l'expérience ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 140,
+    "question": "Il est nécessaire de connaître la langue d'un pays d'accueil avant d'y immigrer. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 141,
+    "question": "Il est important d'aimer son métier. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 142,
+    "question": "Pour des raisons d'égalité, certains gouvernements comptent 50% d'hommes et 50% de femmes. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 143,
+    "question": "Selon vous, aimer son métier est-il nécessaire pour réussir sa carrière professionnelle ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 144,
+    "question": "La plupart des gens veulent paraître jeune que leur âge. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 145,
+    "question": "À votre avis, comment un État peut-il faciliter l'intégration des étrangers ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 146,
+    "question": "Les métiers les plus difficiles devraient être les métiers les mieux payés. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 147,
+    "question": "Changer de métier est possible à tout âge. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 148,
+    "question": "Les associations et les ONG sont les seules à pouvoir aider les plus pauvres. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 149,
+    "question": "Travailler à l'étranger est facile. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 150,
+    "question": "Les diplômes sont indispensables dans la réussite professionnelle. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 151,
+    "question": "Le tourisme contribue à la croissance et au développement du pays. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 152,
+    "question": "Si vous allez vivre au Canada, pensez-vous que vous trouverez facilement du travail ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 153,
+    "question": "Certaines personnes pensent que les sportifs gagnent trop d'argent. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 154,
+    "question": "Selon vous, quelles sont les trois questions importantes à se poser avant de commencer des démarches d'immigration au Québec ? Pourquoi ces trois-là ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 155,
+    "question": "Tout le monde est capable d'occuper des fonctions de responsable (responsable d'un service, un magasin, une association, etc.) Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 156,
+    "question": "Selon vous, quelle est la cause (sociale, humanitaire ou culturelle) la plus prioritaire dans le monde actual? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 157,
+    "question": "Travailler et étudier en même temps est difficile. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 158,
+    "question": "Que pensez-vous des salaires des sportifs ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 159,
+    "question": "La chose la plus importante dans un travail est le salaire. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 160,
+    "question": "Le salaire est plus important que le travail. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 161,
+    "question": "L'importance du travail dans la vie.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 162,
+    "question": "Il faut aimer son travail pour être productif ? Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 163,
+    "question": "Est-il bon de faire plusieurs métiers dans sa carrière ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 164,
+    "question": "Les associations et les ONG sont les seules à pouvoir aider les plus pauvres. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 165,
+    "question": "Pensez-vous que les salaires des sportifs sont exagérés?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 166,
+    "question": "Dans une entreprise, tout le monde devrait avoir le même salaire. Que pensez-vous de cette affirmation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 167,
+    "question": "Si vous allez vivre au Canada, pensez-vous que vous trouverez facilement du travail ? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 168,
+    "question": "Certaines personnes pensent que les sportifs gagnent trop d'argent. Êtes-vous d'accord?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 169,
+    "question": "Le salaire est l'aspect le plus important d'un emploi. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 170,
+    "question": "Quand quelqu'un quitte son pays pour aller vivre ailleurs, c'est souvent parce qu'il n'a pas d'autre choix. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 171,
+    "question": "Il est facile de partir travailler à l'étranger. Êtes-vous d'accord avec cette affirmation.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 172,
+    "question": "Pour quelle(s) raison(s) voudrait-on développer le tourisme dans un pays?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 173,
+    "question": "Est-ce que vous préférez travailler sous la responsabilité d'un homme ou d'une femme? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 174,
+    "question": "Il faut gagner beaucoup d'argent pour pouvoir profiter de la vie. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 175,
+    "question": "Est-ce que l'université devrait être accessible à tout le monde?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 176,
+    "question": "Les métiers difficiles sont les mieux payés ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 177,
+    "question": "Est-il important de favoriser le bien-être au travail ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 178,
+    "question": "Les transports en commun devraient être gratuits en ville. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 179,
+    "question": "Les associations et les ONG sont les seules à pouvoir aider les plus pauvres. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 180,
+    "question": "Vivre sans voiture. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  }
+]

@@ -1,0 +1,1187 @@
+[
+  {
+    "id": 1,
+    "question": "Est-il nécessaire de faire de longues études pour réussir dans sa vie professionnelle ? Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 2,
+    "question": "Pour favoriser l'égalité, certains pays imposent la parité hommes-femmes dans le domaine politique. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 3,
+    "question": "Pensez-vous que l'autorité soit indispensable pour bien éduquer les enfants ? Justifiez votre point de vue.",
+    "isAnswered": false
+  },
+  {
+    "id": 4,
+    "question": "Selon vous, est-il nécessaire de suivre de longues études pour réussir dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 5,
+    "question": "Est-ce plus facile de s'adapter à un nouveau pays quand on est jeune ? Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 6,
+    "question": "Est-il nécessaire que les organisations fournissent des opportunités d'apprentissage régulières à leur personnel ? Cet accès est-il profitable à l'individu ?",
+    "isAnswered": false
+  },
+  {
+    "id": 7,
+    "question": "La diversité sociale et culturelle à l'école favorise-t-elle l'esprit de tolérance chez les élèves ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 8,
+    "question": "D'après vous, comment les jeux vidéo influencent-ils les enfants ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 9,
+    "question": "Quelles peuvent être les motivations d'une personne pour étudier à l'étranger ?",
+    "isAnswered": false
+  },
+  {
+    "id": 10,
+    "question": "Faut-il inclure l'enseignement des technologies modernes (Internet, réseaux sociaux, etc.) dans le programme scolaire ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 11,
+    "question": "Pensez-vous qu'il est utile de s'informer chaque jour afin de mieux connaître le monde qui nous entoure ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 12,
+    "question": "Pensez-vous que la réussite scolaire est une garantie de succès dans la vie ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 13,
+    "question": "Selon vous, devrait-on empêcher l'usage du téléphone portable à l'école ? Pour quelles raisons ?",
+    "isAnswered": false
+  },
+  {
+    "id": 14,
+    "question": "Suivre des études tout en ayant un travail est difficile. Partagez-vous cette opinion ?",
+    "isAnswered": false
+  },
+  {
+    "id": 15,
+    "question": "De plus en plus de parents choisissent d'enseigner eux-mêmes à leurs enfants à domicile plutôt que de les inscrire à l'école. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 16,
+    "question": "Pensez-vous qu'il est nécessaire d'avoir une expérience à l'étranger durant sa carrière professionnelle ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 17,
+    "question": "Pourquoi, selon vous, certaines personnes ne montrent-elles pas d'intérêt pour la politique ?",
+    "isAnswered": false
+  },
+  {
+    "id": 18,
+    "question": "Selon vous, est-ce que les jeunes ont plus de facilité à apprendre une langue étrangère que les personnes âgées ?",
+    "isAnswered": false
+  },
+  {
+    "id": 19,
+    "question": "Pensez-vous qu'il soit important que filles et garçons reçoivent la même éducation ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 20,
+    "question": "Certains parents donnent de l'argent à leurs enfants quand ils réussissent bien à l'école. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 21,
+    "question": "Quand une famille s'installe à l'étranger, est-il préférable de parler aux enfants dans la langue du pays d'accueil ou dans la langue d'origine ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 22,
+    "question": "Pour favoriser l'égalité, certains pays imposent la parité hommes-femmes dans le domaine politique. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 23,
+    "question": "Pensez-vous que l'autorité soit indispensable pour bien éduquer les enfants ? Justifiez votre point de vue.",
+    "isAnswered": false
+  },
+  {
+    "id": 24,
+    "question": "Les universités doivent accepter tous les étudiants sans processus de sélection. Partagez-vous cette opinion ?",
+    "isAnswered": false
+  },
+  {
+    "id": 25,
+    "question": "Donner un téléphone portable à un enfant n'est pas conseillé. Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 26,
+    "question": "Il y a des parents qui décident de s'occuper eux-mêmes de l'éducation de leurs enfants à la maison. Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 27,
+    "question": "Pensez-vous que les établissements scolaires devraient valoriser davantage les activités liées à l'art (musique, théâtre, arts visuels, etc.) ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 28,
+    "question": "Faut-il toujours dire toute la vérité aux enfants ? Donnez votre avis.",
+    "isAnswered": false
+  },
+  {
+    "id": 29,
+    "question": "Connaître le pays d'accueil est-il essentiel pour un immigrant ? Expliquez pourquoi.",
+    "isAnswered": false
+  },
+  {
+    "id": 30,
+    "question": "Selon vous, réussir sa carrière dépend-il surtout des études et du diplôme ?",
+    "isAnswered": false
+  },
+  {
+    "id": 31,
+    "question": "Selon vous, la télévision est-elle indispensable à l'éducation des enfants ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 32,
+    "question": "Pensez-vous que les disciplines culturelles (musique, dessin, théâtre, etc.) ne devraient pas faire partie de l'enseignement scolaire ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 33,
+    "question": "Aujourd'hui, les jeunes sont de moins en moins respectueux. Êtes-vous d'accord ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 34,
+    "question": "Faut-il avoir un niveau d'études élevé pour réussir dans la vie ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 35,
+    "question": "À votre avis, faut-il de l'autorité pour élever correctement un enfant ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 36,
+    "question": "Quelles sont les trois principales choses à réfléchir avant de se lancer dans un projet d'immigration au Québec ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 37,
+    "question": "Vivre une expérience à l'étranger apporte toujours des avantages. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 38,
+    "question": "Les universités devraient-elles bénéficier de plus de financements ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 39,
+    "question": "Selon vous, lire est-il une activité inutile ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 40,
+    "question": "Pensez-vous qu'il est nécessaire d'avoir une expérience à l'étranger durant sa carrière professionnelle ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 41,
+    "question": "Pourquoi, selon vous, certaines personnes ne montrent-elles pas d'intérêt pour la politique ?",
+    "isAnswered": false
+  },
+  {
+    "id": 42,
+    "question": "Selon vous, est-ce que les jeunes ont plus de facilité à apprendre une langue étrangère que les personnes âgées ?",
+    "isAnswered": false
+  },
+  {
+    "id": 43,
+    "question": "D'après vous, comment les jeux vidéo influencent-ils les enfants ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 44,
+    "question": "Quelles peuvent être les motivations d'une personne pour étudier à l'étranger ?",
+    "isAnswered": false
+  },
+  {
+    "id": 45,
+    "question": "Faut-il inclure l'enseignement des technologies modernes (Internet, réseaux sociaux, etc.) dans le programme scolaire ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 46,
+    "question": "Selon vous, doit-on donner une éducation différente aux filles et aux garçons ? Pour quelles raisons ?",
+    "isAnswered": false
+  },
+  {
+    "id": 47,
+    "question": "Selon vous, est-il nécessaire de suivre de longues études pour réussir dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 48,
+    "question": "Est-ce plus facile de s'adapter à un nouveau pays quand on est jeune ? Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 49,
+    "question": "Quelles sont les trois principales choses à réfléchir avant de se lancer dans un projet d'immigration au Québec ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 50,
+    "question": "Pensez-vous qu'il soit nécessaire d'apprécier son métier pour réussir professionnellement ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 51,
+    "question": "La télévision est-elle un bon outil pour acquérir des connaissances ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 52,
+    "question": "Pensez-vous qu'il soit nécessaire de réserver une journée pour les droits des femmes ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 53,
+    "question": "La gentillesse garantit-elle à chaque fois l'écoute et le respect des autres ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 54,
+    "question": "Est-il possible de vivre dans un pays sans connaître sa langue ? Quel est votre point de vue ?",
+    "isAnswered": false
+  },
+  {
+    "id": 55,
+    "question": "De nos jours, est-il possible de changer de métier à tout âge ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 56,
+    "question": "Connaître le pays d'accueil est-il essentiel pour un immigrant ? Expliquez pourquoi.",
+    "isAnswered": false
+  },
+  {
+    "id": 57,
+    "question": "La télévision contribue à l'éducation des enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 58,
+    "question": "Existe-t-il des professions plus utiles que d'autres ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 59,
+    "question": "Doit-on apprendre les technologies à l'école dès le plus jeune âge ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 60,
+    "question": "Les employeurs devraient-ils offrir des formations à leurs employés tout au long de leur carrière ? Est-ce bénéfique pour tous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 61,
+    "question": "La diversité dans les écoles aide-t-elle tous les élèves à mieux s'épanouir ?",
+    "isAnswered": false
+  },
+  {
+    "id": 62,
+    "question": "Pour favoriser l'égalité, certains pays imposent la parité hommes-femmes dans le domaine politique. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 63,
+    "question": "Pensez-vous que l'autorité soit indispensable pour bien éduquer les enfants ? Justifiez votre point de vue.",
+    "isAnswered": false
+  },
+  {
+    "id": 64,
+    "question": "Pensez-vous qu'il soit plus facile pour les jeunes de vivre à l'étranger ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 65,
+    "question": "Pensez-vous que les établissements scolaires devraient valoriser davantage les activités liées à l'art (musique, théâtre, arts visuels, etc.) ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 66,
+    "question": "Faut-il toujours dire toute la vérité aux enfants ? Donnez votre avis.",
+    "isAnswered": false
+  },
+  {
+    "id": 67,
+    "question": "Il est possible de se remettre aux études ou de commencer des études à tout âge. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 68,
+    "question": "Est-il nécessaire d'avoir des diplômes pour réussir dans sa carrière professionnelle ? Justifiez votre réponse.",
+    "isAnswered": false
+  },
+  {
+    "id": 69,
+    "question": "Pensez-vous qu'Internet joue un rôle bénéfique dans l'éducation des enfants ?",
+    "isAnswered": false
+  },
+  {
+    "id": 70,
+    "question": "Quelles leçons ou matières devraient avoir plus de place dans les programmes scolaires ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 71,
+    "question": "Quelle était votre matière préférée à l'école ? Pour quelle raison ?",
+    "isAnswered": false
+  },
+  {
+    "id": 72,
+    "question": "Selon vous, est-il nécessaire de suivre de longues études pour réussir dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 73,
+    "question": "Pensez-vous que chacun puisse assumer un rôle de responsable, par exemple dans un service, un magasin ou une association ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 74,
+    "question": "Les entreprises doivent-elles accepter que les employés se reposent au travail ? Êtes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 75,
+    "question": "Est-ce plus facile de s'adapter à un nouveau pays quand on est jeune ? Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 76,
+    "question": "Existe-t-il des professions plus utiles que d'autres ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 77,
+    "question": "Doit-on apprendre les technologies à l'école dès le plus jeune âge ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 78,
+    "question": "Suivre des études aide à réussir sa carrière professionnelle. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 79,
+    "question": "Est-il difficile d'apprendre une langue étrangère ? Êtes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 80,
+    "question": "Est-il important d'apprendre la langue du pays où l'on vit afin de s'intégrer ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 81,
+    "question": "Selon vous, les jeunes devraient-ils travailler pour couvrir les frais de leurs études ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 82,
+    "question": "Selon vous, lire est-il une activité inutile ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 83,
+    "question": "Pour favoriser l'égalité, certains pays imposent la parité hommes-femmes dans le domaine politique. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 84,
+    "question": "Pensez-vous que l'autorité soit indispensable pour bien éduquer les enfants ? Justifiez votre point de vue.",
+    "isAnswered": false
+  },
+  {
+    "id": 85,
+    "question": "Selon vous, est-il nécessaire de suivre de longues études pour réussir dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 86,
+    "question": "Est-ce plus facile de s'adapter à un nouveau pays quand on est jeune ? Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 87,
+    "question": "Connaître le pays d'accueil est-il essentiel pour un immigrant ? Expliquez pourquoi.",
+    "isAnswered": false
+  },
+  {
+    "id": 88,
+    "question": "Actuellement, avoir un diplôme est souvent nécessaire pour obtenir un travail. Êtes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 89,
+    "question": "À votre avis, faut-il étudier longtemps pour gagner un salaire important ?",
+    "isAnswered": false
+  },
+  {
+    "id": 90,
+    "question": "Pensez-vous que faire l'expérience de la vie à l'étranger garantit le succès dans sa carrière ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 91,
+    "question": "Quelle matière appréciez-vous le plus à l'école ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 92,
+    "question": "Les entreprises ont-elles la responsabilité d'accompagner les nouveaux salariés pour qu'ils s'intègrent plus facilement ? Partagez-vous cette idée ?",
+    "isAnswered": false
+  },
+  {
+    "id": 93,
+    "question": "À votre avis, quels enseignements l'école devrait-elle proposer afin de renforcer la motivation et l'intérêt des élèves ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 94,
+    "question": "Pensez-vous qu'il soit plus facile pour les jeunes de vivre à l'étranger ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 95,
+    "question": "Pensez-vous qu'il soit important que filles et garçons reçoivent la même éducation ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 96,
+    "question": "Certaines personnes décident de ne pas s'intéresser à la politique. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 97,
+    "question": "À votre avis, les jeunes réussissent-ils facilement à maîtriser une langue étrangère ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 98,
+    "question": "Pensez-vous que les personnes handicapées disposent d'une place suffisante dans la société ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 99,
+    "question": "Selon vous, est-il important d'étudier des langues étrangères ? Pour quelles raisons ?",
+    "isAnswered": false
+  },
+  {
+    "id": 100,
+    "question": "Vivre une expérience à l'étranger apporte toujours des avantages. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 101,
+    "question": "Est-il mieux d'apprendre une langue étrangère dès l'enfance ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 102,
+    "question": "Pensez-vous qu'il est compliqué de s'adapter dans un pays étranger ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 103,
+    "question": "Pensez-vous que l'expérience de la vie à l'étranger aide à réussir professionnellement ?",
+    "isAnswered": false
+  },
+  {
+    "id": 104,
+    "question": "Selon vous, quelles sont les trois questions importantes à se poser avant de commencer des démarches d'immigration au Québec ? Pourquoi ces trois-là ?",
+    "isAnswered": false
+  },
+  {
+    "id": 105,
+    "question": "Changer de métier est possible à tout âge. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 106,
+    "question": "Les universités devraient-elles bénéficier de plus de financements ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 107,
+    "question": "Quelles leçons ou matières devraient avoir plus de place dans les programmes scolaires ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 108,
+    "question": "Quelle était votre matière préférée à l'école ? Pour quelle raison ?",
+    "isAnswered": false
+  },
+  {
+    "id": 109,
+    "question": "Faut-il avoir un niveau d'études élevé pour réussir dans la vie ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 110,
+    "question": "À votre avis, faut-il de l'autorité pour élever correctement un enfant ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 111,
+    "question": "Quelles sont les trois principales choses à réfléchir avant de se lancer dans un projet d'immigration au Québec ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 112,
+    "question": "Actuellement, maîtriser plusieurs langues est très utile. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 113,
+    "question": "Est-ce que l'école offre les mêmes chances à tous les élèves ? Partagez votre opinion.",
+    "isAnswered": false
+  },
+  {
+    "id": 114,
+    "question": "Pensez-vous que les jeux vidéo peuvent participer à l'évolution d'un enfant ?",
+    "isAnswered": false
+  },
+  {
+    "id": 115,
+    "question": "Vaut-il mieux travailler sous la responsabilité d'un homme ou d'une femme ?",
+    "isAnswered": false
+  },
+  {
+    "id": 116,
+    "question": "Pensez-vous qu'il soit nécessaire d'apprécier son métier pour réussir professionnellement ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 117,
+    "question": "La télévision est-elle un bon outil pour acquérir des connaissances ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 118,
+    "question": "Pensez-vous qu'il soit nécessaire de réserver une journée pour les droits des femmes ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 119,
+    "question": "La gentillesse garantit-elle à chaque fois l'écoute et le respect des autres ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 120,
+    "question": "Est-il nécessaire que les organisations fournissent des opportunités d'apprentissage régulières à leur personnel ? Cet accès est-il profitable à l'individu ?",
+    "isAnswered": false
+  },
+  {
+    "id": 121,
+    "question": "La diversité sociale et culturelle à l'école favorise-t-elle l'esprit de tolérance chez les élèves ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 122,
+    "question": "Certains parents donnent de l'argent à leurs enfants quand ils réussissent bien à l'école. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 123,
+    "question": "Est-il mieux d'apprendre une langue étrangère dès l'enfance ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 124,
+    "question": "Croyez-vous que les jeux vidéo contribuent au développement des enfants ?",
+    "isAnswered": false
+  },
+  {
+    "id": 125,
+    "question": "Vaut-il mieux travailler sous la responsabilité d'un homme ou d'une femme ?",
+    "isAnswered": false
+  },
+  {
+    "id": 126,
+    "question": "Les employeurs devraient-ils offrir des formations à leurs employés tout au long de leur carrière ? Est-ce bénéfique pour tous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 127,
+    "question": "La diversité dans les écoles aide-t-elle tous les élèves à mieux s'épanouir ?",
+    "isAnswered": false
+  },
+  {
+    "id": 128,
+    "question": "Partir vivre à l'étranger assure-t-il le succès professionnel ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 129,
+    "question": "Quel cours préfériez-vous à l'école et pourquoi l'appréciiez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 130,
+    "question": "Est-il nécessaire que les entreprises aident leurs nouveaux collaborateurs à s'adapter et à s'intégrer ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 131,
+    "question": "Quelles matières l'école devrait-elle proposer pour rendre les cours plus intéressants pour les élèves ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 132,
+    "question": "À votre avis, quel est le meilleur âge pour partir vivre à l'étranger ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 133,
+    "question": "Pensez-vous qu'avoir un bon niveau d'études et des diplômes aide vraiment à réussir dans la vie professionnelle ?",
+    "isAnswered": false
+  },
+  {
+    "id": 134,
+    "question": "D'après vous, quelles matières seraient importantes à enseigner davantage à l'école et pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 135,
+    "question": "Quelle était votre matière préférée à l'école et pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 136,
+    "question": "De quelles manières les entreprises peuvent-elles faciliter l'intégration des nouveaux employés ?",
+    "isAnswered": false
+  },
+  {
+    "id": 137,
+    "question": "Regarder la télévision permet de s'instruire. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 138,
+    "question": "Pensez-vous que la gentillesse garantit toujours d'obtenir de l'attention et du respect ?",
+    "isAnswered": false
+  },
+  {
+    "id": 139,
+    "question": "Le rôle principal de l'école est d'apprendre les matières scolaires. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 140,
+    "question": "Obtenir un emploi quand on est jeune peut poser plus de difficultés. Êtes-vous d'accord ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 141,
+    "question": "Pensez-vous que la performance à l'école influence le succès dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 142,
+    "question": "Pensez-vous qu'on travaille mieux quand on aime ce que l'on fait ?",
+    "isAnswered": false
+  },
+  {
+    "id": 143,
+    "question": "Est-ce qu'une expérience à l'étranger est nécessaire pour réussir professionnellement ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 144,
+    "question": "Pourquoi certaines personnes ne suivent pas la politique ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 145,
+    "question": "Les jeunes peuvent-ils apprendre facilement une langue étrangère ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 146,
+    "question": "À votre avis, les jeunes doivent-ils travailler pour financer leurs études ?",
+    "isAnswered": false
+  },
+  {
+    "id": 147,
+    "question": "Quand est-il préférable de s'expatrier ? Donnez votre opinion.",
+    "isAnswered": false
+  },
+  {
+    "id": 148,
+    "question": "Pensez-vous qu'avoir un bon diplôme aide vraiment à réussir dans la vie professionnelle ? Expliquez votre avis.",
+    "isAnswered": false
+  },
+  {
+    "id": 149,
+    "question": "Regarder la télévision permet de s'instruire. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 150,
+    "question": "Pensez-vous que la gentillesse aide vraiment à se faire respecter ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 151,
+    "question": "À l'école, quelle matière aimiez-vous le plus ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 152,
+    "question": "Quelles matières faudrait-il ajouter à l'école pour que les élèves s'y intéressent plus ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 153,
+    "question": "Aimer son travail aide-t-il à être plus productif ?",
+    "isAnswered": false
+  },
+  {
+    "id": 154,
+    "question": "Pensez-vous que l'apprentissage n'a pas d'âge ?",
+    "isAnswered": false
+  },
+  {
+    "id": 155,
+    "question": "À votre avis, l'autorité joue-t-elle un rôle essentiel dans l'éducation des enfants ?",
+    "isAnswered": false
+  },
+  {
+    "id": 156,
+    "question": "Les jeux vidéo peuvent-ils contribuer au développement des enfants ?",
+    "isAnswered": false
+  },
+  {
+    "id": 157,
+    "question": "Pensez-vous que l'autorité joue un rôle essentiel dans l'éducation des enfants ?",
+    "isAnswered": false
+  },
+  {
+    "id": 158,
+    "question": "Quels sont les avantages d'apprendre une langue étrangère dès le plus jeune âge ? Est-ce que cela favorise l'intégration et la progression professionnelle à l'âge adulte ?",
+    "isAnswered": false
+  },
+  {
+    "id": 159,
+    "question": "Pensez-vous que les jeux vidéo peuvent jouer un rôle positif dans le développement des enfants ? Argumentez votre réponse en tenant compte des aspects éducatifs et sociaux.",
+    "isAnswered": false
+  },
+  {
+    "id": 160,
+    "question": "Les jeux vidéo participent au développement de l'enfant. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 161,
+    "question": "Certains parents donnent de l'argent à leurs enfants pour leurs bons résultats scolaires. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 162,
+    "question": "L'écologie devrait être enseignée dès le plus jeune âge. Est-ce que vous êtes d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 163,
+    "question": "De nos jours, faire des études est indispensable pour trouver un emploi. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 164,
+    "question": "D'après vous, les universités ont-elles besoin de plus d'argent ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 165,
+    "question": "Faire des études aide à réussir sa vie professionnelle. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 166,
+    "question": "Apprendre une langue étrangère est difficile. Êtes-vous d'accord avec cette affirmation?",
+    "isAnswered": false
+  },
+  {
+    "id": 167,
+    "question": "Il est nécessaire d'avoir une expérience professionnelle ou universitaire à l'étranger pour réussir sa carrière professionnelle. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 168,
+    "question": "Certaines personnes préfèrent ne pas s'intéresser à la politique. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 169,
+    "question": "Les jeunes apprennent-ils facilement une nouvelle langue ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 170,
+    "question": "Selon vous, aimer son métier est-il nécessaire pour réussir sa carrière professionnelle ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 171,
+    "question": "Avoir de bons résultats à l'école est un facteur clé pour réussir dans la vie. Êtes vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 172,
+    "question": "Pour comprendre le monde, doit-on toujours s'informer ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 173,
+    "question": "Il est normal que les jeunes travaillent pour financer leurs études. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 174,
+    "question": "Les parents doivent éduquer leurs enfants de la même manière : filles ou garçons, qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 175,
+    "question": "Il est plus difficile de trouver du travail quand on est jeune. Êtes-vous d'accord? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 176,
+    "question": "Les jeux vidéo participent au développement de l'enfant. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 177,
+    "question": "Il n'est jamais trop tard pour apprendre. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 178,
+    "question": "Selon vous, quel rôle joue la télévision dans l'éducation des enfants ?",
+    "isAnswered": false
+  },
+  {
+    "id": 179,
+    "question": "Quel est l'intérêt d'avoir une expérience professionnelle ou universitaire à l'étranger ?",
+    "isAnswered": false
+  },
+  {
+    "id": 180,
+    "question": "La diversité au sein des écoles favorise-t-elle l'épanouissement de tous les élèves. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 181,
+    "question": "L'expérience est plus importante que les diplômes pour trouver un emploi. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 182,
+    "question": "Il est nécessaire d'avoir une expérience professionnelle ou universitaire à l'étranger pour réussir sa carrière professionnelle. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 183,
+    "question": "Certaines personnes préfèrent ne pas s'intéresser à la politique. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 184,
+    "question": "Les jeunes apprennent-ils facilement une nouvelle langue ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 185,
+    "question": "Les sorties pédagogiques (musée, zoos, galeries) pour les enfants sont-elles bénéfiques ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 186,
+    "question": "Pour réussir dans la vie professionnelle, il faut être beau ou belle. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 187,
+    "question": "Internet améliore l'éducation des jeunes. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 188,
+    "question": "La réussite professionnelle dépend du niveau d'étude et du diplôme obtenu. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 189,
+    "question": "Est-il bon de faire plusieurs métiers dans sa carrière ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 190,
+    "question": "Quelles sont les actions citoyennes (aide alimentaire, visite à des malades, projet écologique, etc.) que vous jugez admirables? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 191,
+    "question": "Les programmes scolaires devraient donner plus de place aux activités artistiques (musique, théâtre, dense, etc.). Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 192,
+    "question": "D'après vous, les universités ont-elles besoin de plus d'argent ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 193,
+    "question": "La gentillesse permet toujours d'être entendu et respecté. Êtes-vous d'accord avec cette affirmation?",
+    "isAnswered": false
+  },
+  {
+    "id": 194,
+    "question": "Les voyages dans l'espace coûtent trop cher et sont inutiles. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 195,
+    "question": "Quel était votre cours préféré à l'école ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 196,
+    "question": "Quelles matières des élèves devraient être enseignées à l'école pour les intéresser plus ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 197,
+    "question": "Pour comprendre le monde, doit-on toujours s'informer ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 198,
+    "question": "Avoir de bons résultats à l'école permet de réussir dans la vie. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 199,
+    "question": "Il est normal que les jeunes travaillent pour financer leurs études. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 200,
+    "question": "Les parents doivent éduquer leurs enfants de la même manière : filles ou garçons. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 201,
+    "question": "Pour gagner beaucoup d'argent, il est indispensable d'avoir fait des études. êtes vous d'accord cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 202,
+    "question": "La priorité de l'école, c'est d'enseigner le programme scolaire. Que pensez-vous de cette affirmation ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 203,
+    "question": "Il est possible de vivre dans un pays sans en parler la langue. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 204,
+    "question": "Les parents doivent-ils éduquer leurs filles et leurs garçons de la même manière ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 205,
+    "question": "Une expérience de vie à l'étranger est toujours positive. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 206,
+    "question": "Il faut être autoritaire avec ses enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 207,
+    "question": "Regarder la télé permet de s'instruire. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 208,
+    "question": "Internet a un impact positif dans l'éducation des enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 209,
+    "question": "Les journaux télévisés ne devraient pas diffuser d'images violentes. Êtes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 210,
+    "question": "À votre avis, la télévision est-elle nécessaire à l'éducation des enfants ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 211,
+    "question": "Les matières culturelles (musique, dessin, théâtre, etc.) ne devraient pas être enseignées à l'école. Êtes-vous d'accord? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 212,
+    "question": "Est-ce que vous pensez que l'autorité est nécessaire dans l'éducation d'un enfant ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 213,
+    "question": "Les nouvelles technologies ont un impact positif dans l'enseignement des enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 214,
+    "question": "Il faut gagner beaucoup d'argent pour pouvoir profiter de la vie. Êtes-vous d'accord avec cette affirmation ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 215,
+    "question": "À votre avis, tout le monde est-il capable de s'adapter dans un pays étranger ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 216,
+    "question": "Il n'est jamais trop tard pour apprendre. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 217,
+    "question": "À votre avis, faut-il interdire l'usage du téléphone portable à l'école ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 218,
+    "question": "Certains parents retirent leur enfant de l'école et font la classe à la maison. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 219,
+    "question": "Il n'y a pas d'âge pour faire des études. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 220,
+    "question": "Il n'y a pas d'âge limite pour apprendre. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 221,
+    "question": "Quel est le type d'action solidaire que vous aimeriez faire ?",
+    "isAnswered": false
+  },
+  {
+    "id": 222,
+    "question": "Faire des études aide à réussir sa vie professionnelle. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 223,
+    "question": "Apprendre une langue étrangère est difficile. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 224,
+    "question": "Les parents donnent de l'argent à leurs enfants pour avoir des bonnes notes. Que pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 225,
+    "question": "La télévision participe au développement des enfants. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 226,
+    "question": "À votre avis, la télévision est-elle nécessaire à l'éducation des enfants ? Pourquoi?",
+    "isAnswered": false
+  },
+  {
+    "id": 227,
+    "question": "Les matières culturelles (musique, dessin, théâtre, etc.) ne devraient pas être enseignées à l'école. Êtes-vous d'accord? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 228,
+    "question": "Aujourd'hui, on peut tout apprendre seuls grâce à Internet. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 229,
+    "question": "Selon vous, la liberté d'expression a-t-elle une limite?",
+    "isAnswered": false
+  },
+  {
+    "id": 230,
+    "question": "La priorité de l'école, c'est d'enseigner le programme scolaire. Que pensez-vous de cette affirmation ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 231,
+    "question": "La télévision contribue au développement de l'enfant. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 232,
+    "question": "Est-ce que l'université devrait être accessible à tout le monde?",
+    "isAnswered": false
+  },
+  {
+    "id": 233,
+    "question": "Avoir de bonnes notes dans les études peut contribuer à la réussite dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 234,
+    "question": "De nos jours, on peut tout apprendre seul grâce à l'internet ? Que pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 235,
+    "question": "Les sorties pédagogiques (musée, zoos, galeries) pour les enfants sont-elles bénéfiques ?",
+    "isAnswered": false
+  },
+  {
+    "id": 236,
+    "question": "Quel est le type d'action solidaire que vous aimeriez faire ?",
+    "isAnswered": false
+  },
+  {
+    "id": 237,
+    "question": "Apprendre à tout âge, est-ce possible ?",
+    "isAnswered": false
+  }
+]

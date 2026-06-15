@@ -1,0 +1,950 @@
+[
+  {
+    "id": 1,
+    "question": "Est-il possible de se passer de médicaments aujourd'hui ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 2,
+    "question": "Est-il réellement possible de changer ses coutumes alimentaires à l'âge adulte ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 3,
+    "question": "Certaines personnes estiment qu'il est impossible de combattre le stress. Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 4,
+    "question": "Pensez-vous que vivre en ville provoque toujours du stress ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 5,
+    "question": "Il faut avoir beaucoup d'argent pour être heureux dans la vie. Êtes-vous d'accord ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 6,
+    "question": "Croyez-vous que les enfants restent-ils trop longtemps devant les écrans (TV, téléphone, ordinateur, tablette) ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 7,
+    "question": "Que pensez-vous des gens qui décident de ne jamais regarder la télévision ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 8,
+    "question": "Certaines personnes pensent qu'il faut être riche pour être heureux. Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 9,
+    "question": "À votre avis, les jeux vidéo peuvent-ils nuire aux enfants ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 10,
+    "question": "Il n'est pas facile de vivre en solitaire. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 11,
+    "question": "La bonne santé exige-t-elle de consommer seulement des produits biologiques ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 12,
+    "question": "Certaines préfèrent ne plus regarder les actualités télévisées. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 13,
+    "question": "Est-il raisonnable de faire travailler les personnes jusqu'à l'âge de 70 ans ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 14,
+    "question": "Quelles mesures pourrait-on prendre pour inciter les personnes à faire davantage de sport ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 15,
+    "question": "Le plus important pour conserver la santé est-il de bien se nourrir ? Qu'en pensez-vous ?Le plus important pour conserver la santé est-il de bien se nourrir ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 16,
+    "question": "Pensez-vous que vivre en ville provoque toujours du stress ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 17,
+    "question": "Certaines personnes estiment qu'il est impossible de combattre le stress. Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 18,
+    "question": "Pensez-vous qu'un animal de compagnie peut être positif pour une personne âgée ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 19,
+    "question": "Pensez-vous qu'on devrait interdire les jeux d'argent et de hasard ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 20,
+    "question": "Est-il possible de se passer de médicaments aujourd'hui ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 21,
+    "question": "Faut-il forcer les enfants à faire du sport ? Qu'en pensez-vous ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 22,
+    "question": "De nombreuses personnes se tournent vers la chirurgie esthétique pour sembler plus jeunes. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 23,
+    "question": "Certaines préfèrent ne plus regarder les actualités télévisées. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 24,
+    "question": "Pensez-vous qu'il serait préférable d'interdire l'utilisation des téléphones portables aux enfants ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 25,
+    "question": "Pensez-vous que le gouvernement devrait interdire la vente de cigarettes et d'alcool ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 26,
+    "question": "À votre avis, les jeux vidéo peuvent-ils nuire aux enfants ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 27,
+    "question": "Faut-il forcer les enfants à faire du sport ? Qu'en pensez-vous ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 28,
+    "question": "De nombreuses personnes se tournent vers la chirurgie esthétique pour sembler plus jeunes. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 29,
+    "question": "Que pensez-vous de la qualité de la nourriture dans votre pays ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 30,
+    "question": "Le stress peut avoir des effets positifs et encourager les personnes à agir. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 31,
+    "question": "Est-il possible de se fier aux rendez-vous médicaux à distance ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 32,
+    "question": "Pensez-vous que nos habitudes alimentaires se transforment au fil des années ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 33,
+    "question": "Est-ce que le stress peut devenir un facteur de motivation ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 34,
+    "question": "Actuellement, beaucoup de gens cherchent à améliorer leur apparence. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 35,
+    "question": "La vie en ville est-elle plus facile pour les personnes âgées que la vie à la campagne ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 36,
+    "question": "De plus en plus de gens choisissent de devenir végétariens. Que pensez-vous de ce régime alimentaire ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 37,
+    "question": "Tous les étés, les magazines publient des recommandations pour perdre du poids. À votre avis, ces informations sont-elles efficaces et crédibles ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 38,
+    "question": "Les jeux vidéo constituent-ils un danger pour les joueurs ? Expliquez pourquoi.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 39,
+    "question": "La plupart des gens essaient-ils de paraître plus jeunes que leur âge ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 40,
+    "question": "Peut-on vivre sans utiliser de médicaments ? Partagez-vous cette opinion ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 41,
+    "question": "Est-il possible de se passer de médicaments aujourd'hui ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 42,
+    "question": "Est-il possible de se fier aux rendez-vous médicaux à distance ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 43,
+    "question": "Arrêter de consommer de la viande est nécessaire pour rester en bonne santé. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 44,
+    "question": "Le plus important pour conserver la santé est-il de bien se nourrir ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 45,
+    "question": "Est-il possible de se passer de médicaments aujourd'hui ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 46,
+    "question": "À votre avis, les jeux vidéo peuvent-ils nuire aux enfants ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 47,
+    "question": "Selon certains, la vie rurale est plus bénéfique pour la santé que la vie urbaine. Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 48,
+    "question": "Tous les soins médicaux devraient-ils être offerts gratuitement à tout le monde ? Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 49,
+    "question": "Pensez-vous que la vie en ville soit plus stressante que la vie à la campagne ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 50,
+    "question": "L'utilisation des réseaux sociaux ou des applications rend-elle les gens moins dynamiques ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 51,
+    "question": "Permettre aux employés de faire une sieste au travail est une bonne chose. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 52,
+    "question": "Est-il raisonnable de faire travailler les personnes jusqu'à l'âge de 70 ans ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 53,
+    "question": "Selon vous, quelle est la cause (sociale, humanitaire ou culturelle) la plus prioritaire dans le monde actuel ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 54,
+    "question": "Les journaux télévisés ne devraient pas diffuser d'images violentes. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 55,
+    "question": "Quelles mesures pourrait-on prendre pour inciter les personnes à faire davantage de sport ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 56,
+    "question": "La bonne santé exige-t-elle de consommer seulement des produits biologiques ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 57,
+    "question": "Certaines préfèrent ne plus regarder les actualités télévisées. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 58,
+    "question": "Commencer un sport après 50 ans est‑il bénéfique ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 59,
+    "question": "l'État doit-il assurer la gratuité des soins pour les citoyens ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 60,
+    "question": "Est-il réellement possible de changer ses coutumes alimentaires à l'âge adulte ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 61,
+    "question": "Croyez-vous que les enfants restent-ils trop longtemps devant les écrans (TV, téléphone, ordinateur, tablette) ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 62,
+    "question": "Que pensez-vous des gens qui décident de ne jamais regarder la télévision ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 63,
+    "question": "Pensez-vous que nos habitudes alimentaires se transforment au fil des années ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 64,
+    "question": "Chaque été, on trouve beaucoup de conseils pour perdre du poids dans les magazines. Sont-ils vraiment utiles et fiables ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 65,
+    "question": "La vie en ville est-elle plus facile pour les personnes âgées que la vie à la campagne ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 66,
+    "question": "De plus en plus de gens choisissent de devenir végétariens. Que pensez-vous de ce régime alimentaire ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 67,
+    "question": "Faut-il forcer les enfants à faire du sport ? Qu'en pensez-vous ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 68,
+    "question": "De nombreuses personnes se tournent vers la chirurgie esthétique pour sembler plus jeunes. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 69,
+    "question": "Certaines personnes préfèrent vivre sans se servir de la technologie (téléphone, Internet, ordinateur). Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 70,
+    "question": "Pensez-vous qu'il faut protéger le public, notamment les jeunes, des images violentes aux infos ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 71,
+    "question": "Est-il vrai que vivre à la ville est plus stressant que vivre à la campagne ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 72,
+    "question": "Chaque été, on trouve beaucoup de conseils pour perdre du poids dans les magazines. Sont-ils vraiment utiles et fiables ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 73,
+    "question": "De nos jours, l'apparence est importante pour beaucoup de personnes. Que pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 74,
+    "question": "Internet a-t-il un impact positif sur le bonheur des personnes ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 75,
+    "question": "Voyager seul(e) est-il parfois un meilleur choix que voyager accompagné(e) ? Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 76,
+    "question": "Êtes-vous d'accord avec l'idée que les journaux télévisés devraient éviter de diffuser des images violentes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 77,
+    "question": "Doit-on empêcher les enfants d'utiliser un téléphone ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 78,
+    "question": "Trouvez-vous acceptable de prolonger l'âge de départ à la retraite jusqu'à 70 ans ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 79,
+    "question": "Faut-il rendre les soins médicaux gratuits pour tout le monde ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 80,
+    "question": "Est-il judicieux d'offrir un téléphone portable aux enfants ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 81,
+    "question": "De nos jours, les jeunes rejettent l'idée de vieillir. Quel est votre avis sur cette idée ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 82,
+    "question": "Chaque été, de nombreux magazines publient des conseils et des régimes pour perdre du poids rapidement. Pensez-vous que ces recommandations sont fiables et utiles ? Justifiez votre réponse.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 83,
+    "question": "Chaque année, à l'arrivée de l'été, beaucoup de magazines proposent des régimes pour perdre du poids. Pensez-vous que ces conseils sont utiles et sérieux ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 84,
+    "question": "Pour être en bonne santé, il est préférable de vivre à la campagne plutôt qu'en ville. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 85,
+    "question": "De nos jours, tout le monde veut paraître beau, que pensez-vous de la beauté ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 86,
+    "question": "Internet nous rend heureux. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 87,
+    "question": "Certaines personnes préfèrent voyager seules. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 88,
+    "question": "À votre avis, comment peut-on donner envie aux gens de faire davantage de sport?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 89,
+    "question": "Pour être en bonne santé, il faut arrêter de manger de la viande. Que pensez-vous de cette affirmation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 90,
+    "question": "Vivre en ville est plus stressant qu'à la campagne. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 91,
+    "question": "Les journaux télévisés ne devraient pas diffuser d'images violentes. Êtes-vous d'accord?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 92,
+    "question": "Est-ce que vous pensez que l'État devrait interdire la vente de tabac et d'alcool ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 93,
+    "question": "Les journaux télévisés ne devraient pas diffuser d'images violentes. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 94,
+    "question": "L'Internet rend les gens solitaires. Que pensez-vous de cette affirmation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 95,
+    "question": "Certaines personnes refusent de regarder les actualités diffusées à la télévision. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 96,
+    "question": "Les personnes âgées ont besoin d'avoir un animal de compagnie, qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 97,
+    "question": "Les jeux du hasard, qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 98,
+    "question": "Il faut obliger les enfants à faire du sport. Êtes-vous d'accord? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 99,
+    "question": "De plus en plus de personnes font appel à la chirurgie esthétique pour rester jeune. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 100,
+    "question": "Certaines personnes préfèrent vivre sans technologie (Internet, ordinateur, téléphone). Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 101,
+    "question": "L'Internet rend les gens solitaires. Que pensez-vous de cette affirmation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 102,
+    "question": "Certaines personnes refusent de regarder les actualités diffusées à la télévision. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 103,
+    "question": "De nos jours, tout le monde veut paraître beau, que pensez-vous de la beauté ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 104,
+    "question": "Les jeux vidéo peuvent-ils favoriser le développement des enfants ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 105,
+    "question": "Les habitudes alimentaires évoluent au fil de la vie. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 106,
+    "question": "Vivre en ville est plus stressant qu'à la campagne. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 107,
+    "question": "Certaines personnes préfèrent vivre sans technologie (Internet, ordinateur, téléphone). Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 108,
+    "question": "Il faut obliger les enfants à faire du sport. Êtes-vous d'accord? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 109,
+    "question": "Il est possible de vivre sans médicaments. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 110,
+    "question": "De nos jours, tout le monde veut rester jeune. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 111,
+    "question": "Les jeux vidéos sont dangereux. Qu'en pensez vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 112,
+    "question": "Les journaux télévisés ne devraient pas diffuser d'images violentes. Êtes-vous d'accord?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 113,
+    "question": "il faut aimer son travail pour être productif. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 114,
+    "question": "De jeunes adultes canadiens préfèrent rester vivre chez leurs parents parce qu'ils s'y sentent bien. Quel regard portez-vous sur cette situation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 115,
+    "question": "Certaines personnes refusent de regarder les actualités diffusées à la télévision. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 116,
+    "question": "L'argent fait-il le bonheur ? Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 117,
+    "question": "Consommer des produits bio est réservé aux personnes les plus riches. Êtes vous d'accord? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 118,
+    "question": "À votre avis, comment peut-on donner envie aux gens de faire davantage de sport?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 119,
+    "question": "On voit de plus en plus de produits bio dans les supermarchés. Selon vous, est-ce une bonne chose ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 120,
+    "question": "Le temps passé devant la télévision est du temps perdu. Etes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 121,
+    "question": "Comment trouvez-vous l'alimentation dans votre pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 122,
+    "question": "Nous utilisons tous les jours des appareils électroniques (ordinateurs, téléphones portables, tablettes, etc.). Selon vous, quels sont les risques liés à leur utilisation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 123,
+    "question": "La consommation des produits bio est bénéfique. Qu'en pensez vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 124,
+    "question": "Les personnes âgées ont besoin d'avoir un animal de compagnie. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 125,
+    "question": "Selon vous, aimer son métier est-il nécessaire pour réussir sa carrière professionnelle ? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 126,
+    "question": "Il est difficile de vivre seul(e). Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 127,
+    "question": "Le stress est stimulant. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 128,
+    "question": "Pensez-vous qu'il soit important de consacrer une journée aux droits des femmes ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 129,
+    "question": "On peut vivre heureux en étant célibataire. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 130,
+    "question": "Le stress est un bon stimulant. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 131,
+    "question": "De nos jours, tout le monde veut être beau. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 132,
+    "question": "Chaque année, à l'arrivée de l'été, beaucoup de magazines proposent des régimes pour perdre du poids. Pensez-vous que ces conseils sont utiles et sérieux ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 133,
+    "question": "La plupart des gens veulent paraître jeune que leur âge. Q'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 134,
+    "question": "De nombreux magazines proposent des conseils pour perdre du poids. Êtes-vous favorable à cette pratique ou y êtes-vous opposé ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 135,
+    "question": "Les animaux de compagnie sont-ils essentiels pour le bien-être des personnes âgées ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 136,
+    "question": "Les menus végétariens sont-ils une alternative saine et durable à l'alimentation traditionnelle. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 137,
+    "question": "Pensez-vous que les enfants passent trop de temps devant les écrans (ordinateurs, tablettes, téléphones, télévisions, etc.) ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 138,
+    "question": "Les employeurs doivent-ils autoriser la sieste au travail. Que pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 139,
+    "question": "Il faut encourager les enfants à participer aux compétitions sportives. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 140,
+    "question": "Pour une personne âgée, il est plus facile de vivre en ville qu'à la campagne. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 141,
+    "question": "De plus en plus de personnes choisissent de devenir végétariennes. Que pensez-vous de ce mode d'alimentation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 142,
+    "question": "Pour être en bonne santé, il faut arrêter de manger de la viande. Que pensez-vous de cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 143,
+    "question": "Est-il important de favoriser le bien-être au travail ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 144,
+    "question": "Pour être heureux, il faut avoir un bon salaire. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 145,
+    "question": "À votre avis, l'usage des téléphones portables devrait-il être interdit aux enfants ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 146,
+    "question": "Il n'est pas nécessaire d'avoir des ami(e)s pour être heureux(se). Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 147,
+    "question": "Est-ce que vous pensez que l'État devrait interdire la vente de tabac et d'alcool ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 148,
+    "question": "Pensez-vous que les enfants passent trop de temps devant les écrans (ordinateurs, tablettes, téléphones, télévisions, etc.)? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 149,
+    "question": "Il n'est pas nécessaire d'avoir des ami(e)s pour être heureux(se). Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 150,
+    "question": "Est-ce que vous pensez que l'État devrait interdire la vente de tabac et d'alcool? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 151,
+    "question": "Pensez-vous que faire travailler les gens jusqu'à 70 ans est une mesure acceptable ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 152,
+    "question": "Comment trouvez-vous l'alimentation dans votre pays ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 153,
+    "question": "Le stress est stimulant. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 154,
+    "question": "Les jeux vidéo ont des effets négatifs sur les enfants. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 155,
+    "question": "Faut-il gagner beaucoup d'argent pour pouvoir vivre ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 156,
+    "question": "Pour être heureux dans la vie, il faut avoir un bon salaire ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 157,
+    "question": "Vivre sans médicaments est impossible. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 158,
+    "question": "De plus en plus de personnes font appel à la chirurgie esthétique pour rester jeunes. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  }
+]

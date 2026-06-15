@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "question": "Selon vous, les prestations sociales réduisent-elles la solidarité entre les membres d'une famille ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 2,
+    "question": "Partir vivre à l'étranger avec ses proches est-ce moins difficile que de s'y rendre seul(e) ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 3,
+    "question": "Quel est votre avis sur le fait de posséder un animal domestique chez soi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 4,
+    "question": "Il est préférable de ne pas travailler avec ses proches. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 5,
+    "question": "À votre avis, la famille occupe-t-elle la place la plus importante dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 6,
+    "question": "Croyez-vous que les personnes continuent à cuisiner régulièrement aujourd'hui ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 7,
+    "question": "À votre avis, les enfants peuvent-ils aider à mieux s'intégrer lorsqu'on arrive dans un pays étranger ? Expliquez pourquoi.",
+    "isAnswered": false
+  },
+  {
+    "id": 8,
+    "question": "De nombreuses personnes consacrent leur temps libre à des activités bénévoles. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 9,
+    "question": "De jeunes Canadiens choisissent d'habiter chez leurs parents, parce qu'ils s'y sentent confortables. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 10,
+    "question": "Pensez-vous qu'il soit plus simple de vivre seul(e) que de vivre en famille ?",
+    "isAnswered": false
+  },
+  {
+    "id": 11,
+    "question": "Pensez-vous que l'on puisse être épanoui en vivant seul ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 12,
+    "question": "Quel est votre avis sur le fait de posséder un animal domestique chez soi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 13,
+    "question": "Selon vous, les prestations sociales réduisent-elles la solidarité entre les membres d'une famille ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 14,
+    "question": "De jeunes Canadiens choisissent d'habiter chez leurs parents, parce qu'ils s'y sentent confortables. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 15,
+    "question": "Selon vous, est-il possible d'être heureux sans avoir d'amis ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 16,
+    "question": "Est-il possible de se sentir heureux en restant célibataire ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 17,
+    "question": "Faut-il que les parents surveillent les amis de leurs enfants ? Quel est votre point de vue ?",
+    "isAnswered": false
+  },
+  {
+    "id": 18,
+    "question": "Est-il important d'adopter une attitude autoritaire envers ses enfants ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 19,
+    "question": "Vaut-il mieux immigrer seul(e) ou avec sa famille ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 20,
+    "question": "Peut-on considérer les membres de la famille comme nos meilleurs amis ? Expliquez pourquoi.",
+    "isAnswered": false
+  },
+  {
+    "id": 21,
+    "question": "À votre avis, les enfants peuvent-ils aider à mieux s'intégrer lorsqu'on arrive dans un pays étranger ? Expliquez pourquoi.",
+    "isAnswered": false
+  },
+  {
+    "id": 22,
+    "question": "Selon vous, est-ce simple de créer des amitiés lorsqu'on arrive dans un pays étranger ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 23,
+    "question": "Selon certains, des personnes très différentes ne peuvent pas garder une amitié durable. Êtes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 24,
+    "question": "Les personnes âgées offrent souvent des conseils utiles. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 25,
+    "question": "Selon vous, est-il préférable d'avoir une grande famille ou de vrais amis ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 26,
+    "question": "Est-il pratique de continuer à vivre avec ses parents après l'âge de 25 ans ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 27,
+    "question": "Selon vous, les prestations sociales réduisent-elles la solidarité entre les membres d'une famille ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 28,
+    "question": "Pensez-vous que l'on puisse être épanoui en vivant seul ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 29,
+    "question": "Selon vous, les prestations sociales réduisent-elles la solidarité entre les membres d'une famille ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 30,
+    "question": "Les animaux domestiques occupent une place trop grande dans notre vie sociale. Quel est votre avis ?",
+    "isAnswered": false
+  },
+  {
+    "id": 31,
+    "question": "Est-il préférable d'avoir une famille nombreuse ou plutôt de compter sur quelques amis très proches ? Quelle est votre opinion ?",
+    "isAnswered": false
+  },
+  {
+    "id": 32,
+    "question": "À votre avis, la famille occupe-t-elle la place la plus importante dans la vie ?",
+    "isAnswered": false
+  },
+  {
+    "id": 33,
+    "question": "Croyez-vous que les personnes continuent à cuisiner régulièrement aujourd'hui ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 34,
+    "question": "Les amitiés formées sur Internet sont-elles aussi solides que les liens familiaux ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 35,
+    "question": "Pensez-vous qu'il soit plus simple de vivre seul(e) que de vivre en famille ?",
+    "isAnswered": false
+  },
+  {
+    "id": 36,
+    "question": "De jeunes adultes canadiens préfèrent rester vivre chez leurs parents parce qu'ils s'y sentent bien. Quel regard portez-vous sur cette situation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 37,
+    "question": "Certaines personnes choisissent de ne pas avoir d'enfant. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 38,
+    "question": "Selon vous, est-il préférable d'avoir une grande famille ou de vrais amis ? Expliquez.",
+    "isAnswered": false
+  },
+  {
+    "id": 39,
+    "question": "De jeunes Canadiens choisissent d'habiter chez leurs parents, parce qu'ils s'y sentent confortables. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 40,
+    "question": "Est-il possible de se sentir heureux en restant célibataire ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 41,
+    "question": "Partir vivre à l'étranger avec ses proches est-ce moins difficile que de s'y rendre seul(e) ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 42,
+    "question": "Vaut-il mieux immigrer seul(e) ou avec sa famille ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 43,
+    "question": "Peut-on facilement se faire des amis en arrivant dans un nouveau pays ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 44,
+    "question": "Pensez-vous que deux personnes très différentes peuvent rester amies toute leur vie ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 45,
+    "question": "Vaut-il mieux être entouré d'une grande famille ou d'amis proches et fidèles ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 46,
+    "question": "Selon vous, vaut-il mieux posséder une famille nombreuse ou de solides amitiés ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 47,
+    "question": "Pensez-vous qu'il est possible de trouver le bonheur en vivant célibataire ?",
+    "isAnswered": false
+  },
+  {
+    "id": 48,
+    "question": "Est-ce bien de travailler avec des amis ou des membres de sa famille ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 49,
+    "question": "Peut-on considérer les membres de la famille comme nos meilleurs amis ? Expliquez pourquoi.",
+    "isAnswered": false
+  },
+  {
+    "id": 50,
+    "question": "Pensez-vous qu'il est acceptable de ne pas vouloir avoir d'enfants ?",
+    "isAnswered": false
+  },
+  {
+    "id": 51,
+    "question": "À votre avis, les adolescents ont-ils vraiment besoin d'un téléphone personnel ?",
+    "isAnswered": false
+  },
+  {
+    "id": 52,
+    "question": "Les relations créées sur Internet sont-elles aussi fortes que les liens familiaux ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 53,
+    "question": "Le célibat empêche-t-il d'être heureux ? Quelle est votre opinion ?",
+    "isAnswered": false
+  },
+  {
+    "id": 54,
+    "question": "Est-il préférable d'avoir une grande famille ou des amis proches ? Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 55,
+    "question": "De nos jours, certaines personnes décident de ne pas avoir d'enfants. Quel est votre avis sur cette décision ?",
+    "isAnswered": false
+  },
+  {
+    "id": 56,
+    "question": "Pensez-vous qu'il est important, de nos jours, que les enfants et les adolescents possèdent leur propre téléphone portable ?",
+    "isAnswered": false
+  },
+  {
+    "id": 57,
+    "question": "Selon vous, est-il plus simple et agréable de vivre seul que de vivre en famille ?",
+    "isAnswered": false
+  },
+  {
+    "id": 58,
+    "question": "Certaines personnes font le choix de ne pas avoir d'enfant. Quels sont les facteurs qui motivent cette décision et quelles en sont les implications sociétales et personnelles ?",
+    "isAnswered": false
+  },
+  {
+    "id": 59,
+    "question": "Dans le contexte actuel, les enfants et les adolescents devraient-ils posséder leur propre téléphone portable ? Quels sont les avantages et les inconvénients de cette pratique ?",
+    "isAnswered": false
+  },
+  {
+    "id": 60,
+    "question": "Certaines personnes choisissent de ne pas avoir d'enfant. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 61,
+    "question": "Aujourd'hui, les enfants et les adolescents doivent avoir leur propre téléphone portable. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 62,
+    "question": "À votre avis, l'usage des téléphones portables devrait-il être interdit aux enfants ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 63,
+    "question": "Il n'est pas nécessaire d'avoir des ami(e)s pour être heureux(se). Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 64,
+    "question": "Certaines personnes choisissent de ne pas avoir d'enfant. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 65,
+    "question": "Aujourd'hui, les enfants et les adolescents doivent avoir leur propre téléphone portable. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 66,
+    "question": "De jeunes adultes canadiens préfèrent rester vivre chez leurs parents parce qu'ils s'y sentent bien. Quel regard portez-vous sur cette situation?",
+    "isAnswered": false
+  },
+  {
+    "id": 67,
+    "question": "Immigrer seul(e) ou en famille, qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 68,
+    "question": "Les parents doivent laisser leurs enfants utiliser les réseaux sociaux ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 69,
+    "question": "Les jeux vidéo sont dangereux pour les jeunes. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 70,
+    "question": "Aujourd'hui, les enfants et les adolescents doivent avoir leur propre téléphone portable. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 71,
+    "question": "Faut-il interdire aux enfants l'utilisation du téléphone portable ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 72,
+    "question": "Devrons nous laisser nos enfants aller sur internet ?",
+    "isAnswered": false
+  },
+  {
+    "id": 73,
+    "question": "Les enfants s'intègrent facilement dans un pays étranger. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 74,
+    "question": "S'intégrer dans un nouveau pays est plus facile si on a des enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 75,
+    "question": "Certaines personnes pensent qu'il faut éviter de travailler avec un membre de sa famille. Etes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 76,
+    "question": "La télévision contribue au développement de l'enfant. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 77,
+    "question": "À votre avis, l'usage des téléphones portables devrait-il être interdit aux enfants ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 78,
+    "question": "Avoir une grande famille ou de bons amis ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 79,
+    "question": "Faut-il être autoritaire avec ses enfants ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 80,
+    "question": "De nos jours, les jeunes sont de moins en moins polis. Êtes-vous d'accord ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 81,
+    "question": "Prendre la décision de quitter son pays est facile. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 82,
+    "question": "À la maison, les parents devraient interdire à leurs enfants l'utilisation d'Internet. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 83,
+    "question": "Les parents doivent contrôler les fréquentations de leurs enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 84,
+    "question": "Il est plus facile de vivre seul(e) qu'en famille. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 85,
+    "question": "La télévision contribue au développement de l'enfant. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 86,
+    "question": "Certaines personnes préfèrent être célibataire. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 87,
+    "question": "Certaines personnes choisissent de ne pas avoir d'enfant. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 88,
+    "question": "Deux personnes très différentes ne pourront jamais devenir amies pour toute la vie. Etes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 89,
+    "question": "Quand on habite à l'étranger avec ses enfants, faut-il leur parler dans la langue du pays d'accueil ou dans celle de notre pays d'origine ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 90,
+    "question": "De jeunes adultes canadiens préfèrent rester vivre chez leurs parents parce qu'ils s'y sentent bien. Quel regard porterez-vous sur cette situation?",
+    "isAnswered": false
+  },
+  {
+    "id": 91,
+    "question": "Les personnes âgées donnent toujours de bons conseils. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 92,
+    "question": "Faut-il toujours dire la vérité aux enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 93,
+    "question": "Est-ce facile de vivre loin de sa famille ? Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 94,
+    "question": "Les membres de notre famille sont nos meilleurs amis. Êtes-vous d'accord avec cette affirmation ? pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 95,
+    "question": "Certaines personnes pensent qu'il faut éviter de travailler avec un membre de sa famille. Etes-vous d'accord ?",
+    "isAnswered": false
+  },
+  {
+    "id": 96,
+    "question": "Tous les membres du foyer doivent participer aux tâches ménagères. Êtes-vous d'accord avec cette affirmation ?",
+    "isAnswered": false
+  },
+  {
+    "id": 97,
+    "question": "Les tâches ménagères ont-elles une importance dans notre quotidien?",
+    "isAnswered": false
+  },
+  {
+    "id": 98,
+    "question": "Les membres de notre famille sont nos meilleurs amis. Êtes-vous d'accord avec cette affirmation ? pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 99,
+    "question": "Il est plus facile de vivre seul(e) qu'en famille. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 100,
+    "question": "Il faut être autoritaire avec ses enfants. Qu'en pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 101,
+    "question": "Quand on habite à l'étranger avec ses enfants, faut-il leur parler avec la langue maternelle ou avec la langue du pays d'accueil ? Pourquoi ?",
+    "isAnswered": false
+  },
+  {
+    "id": 102,
+    "question": "Tous les membres du foyer doivent participer aux tâches ménagères ?",
+    "isAnswered": false
+  },
+  {
+    "id": 103,
+    "question": "Les parents donnent de l'argent à leurs enfants pour avoir de bonnes notes. Que pensez-vous ?",
+    "isAnswered": false
+  },
+  {
+    "id": 104,
+    "question": "Vivre avec ses parents après l'âge de 25 ans est peut-être pratique. Qu'en pensez-vous?",
+    "isAnswered": false
+  },
+  {
+    "id": 105,
+    "question": "Faut-il toujours dire la vérité aux enfants ?",
+    "isAnswered": false
+  }
+]

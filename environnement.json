@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "question": "La présence des produits bio augmente dans les grandes surfaces. Selon vous, est-ce une évolution bénéfique ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 2,
+    "question": "Tout le monde peut participer au tri des déchets. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 3,
+    "question": "Pensez-vous qu'il soit possible de développer l'économie tout en préservant l'environnement ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 4,
+    "question": "Pour la protection de la planète, les efforts de chaque personne (tri, économie d'électricité, etc.) sont nécessaires. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 5,
+    "question": "Que pensez-vous des habitudes de consommation dans les pays riches ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 6,
+    "question": "Quel est votre avis sur les actions prises dans votre pays pour diminuer la pollution ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 7,
+    "question": "De nos jours, il est possible de vivre sans voiture. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 8,
+    "question": "Pensez-vous que les transports en commun doivent être accessibles gratuitement à tous les habitants des grandes villes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 9,
+    "question": "Pensez-vous qu'il soit possible de vivre sans voiture dans la vie actuelle ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 10,
+    "question": "Selon vous, doit-on protéger tous les animaux en voie de disparition ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 11,
+    "question": "La croissance du tourisme peut détériorer certaines régions. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 12,
+    "question": "Offrir la gratuité des transports en commun dans les villes est-il une solution intéressante ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 13,
+    "question": "Pensez-vous que la croissance du tourisme est en contradiction avec la protection de la nature ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 14,
+    "question": "Quel est votre avis sur les actions prises dans votre pays pour diminuer la pollution ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 15,
+    "question": "Est-il plus plaisant de vivre à la campagne qu'en ville ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 16,
+    "question": "Faut-il que les transports en commun soient accessibles gratuitement à tout le monde ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 17,
+    "question": "La croissance du tourisme peut détériorer certaines régions. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 18,
+    "question": "La consommation d'objets comme les vêtements et les téléphones est-elle excessive ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 19,
+    "question": "Pensez-vous que les actions simples de chaque jour puissent réellement avoir un impact sur la protection de la planète ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 20,
+    "question": "Que pensez-vous des habitudes de consommation dans les pays riches ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 21,
+    "question": "Tout le monde peut agir pour produire moins de déchets. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 22,
+    "question": "La consommation d'objets comme les vêtements et les téléphones est-elle excessive ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 23,
+    "question": "Il faut diminuer la circulation des voitures en ville. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 24,
+    "question": "Pour préserver la planète, les transports en commun devraient être gratuits. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 25,
+    "question": "Selon vous, doit-on protéger tous les animaux en voie de disparition ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 26,
+    "question": "Quel est votre avis sur les actions prises dans votre pays pour diminuer la pollution ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 27,
+    "question": "L'éducation à l'environnement devrait commencer très tôt chez les enfants. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 28,
+    "question": "Les autorités devraient-elles restreindre les déplacements en avion pour préserver l'environnement ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 29,
+    "question": "Pensez-vous que les actions simples de chaque jour puissent réellement avoir un impact sur la protection de la planète ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 30,
+    "question": "Pensez-vous que les transports en commun doivent être accessibles gratuitement à tous les habitants des grandes villes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 31,
+    "question": "Pour protéger la planète, faut-il acheter des aliments produits localement et selon les saisons ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 32,
+    "question": "Pensez-vous qu'il soit possible de développer l'économie tout en préservant l'environnement ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 33,
+    "question": "La croissance du tourisme peut détériorer certaines régions. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 34,
+    "question": "Est-il important que les transports en commun soient gratuits pour préserver l'environnement ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 35,
+    "question": "Pensez-vous qu'il est possible, dans le monde actuel, de vivre sans posséder de voiture ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 36,
+    "question": "Pour lutter contre la pollution, les États doivent-ils limiter les voyages en avion ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 37,
+    "question": "Les transports en commun devraient-ils être gratuits pour tous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 38,
+    "question": "Une entreprise doit donner la priorité au bien-être de ses employés pour bien fonctionner. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 39,
+    "question": "D'après vous, est-il possible de développer l'économie et de respecter l'environnement en même temps ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 40,
+    "question": "La place accordée aux animaux de compagnie dans la société est trop importante. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 41,
+    "question": "Il est nécessaire de limiter la circulation des voitures en ville. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 42,
+    "question": "Pour protéger la planète, les transports publics devraient être gratuits. Que pensez-vous de cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 43,
+    "question": "Le tourisme détruit certaines régions. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 44,
+    "question": "Économie d'eau et d'électricité : Discutez des stratégies pour réduire la consommation d'eau et d'électricité dans un ménage, et des bénéfices environnementaux et économiques associés.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 45,
+    "question": "Que pensez-vous de la vie sans voiture ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 46,
+    "question": "D'après vous, est-il possible de développer l'économie et de respecter l'environnement en même temps ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 47,
+    "question": "Devrons nous interdire la circulation des véhicules dans les villes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 48,
+    "question": "Est-il important de développer les énergies renouvelable.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 49,
+    "question": "Les zoos ont-ils une utilité? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 50,
+    "question": "Que pensez-vous des habitudes de consommation dans les pays riches ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 51,
+    "question": "Pour protéger la planète, les transports publics devraient être gratuits. Que pensez-vous de cette affirmation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 52,
+    "question": "Les transports en commun doivent être gratuits en ville. Est-ce une bonne idée selon vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 53,
+    "question": "Le développement du tourisme est contraire à la protection de l'environnement. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 54,
+    "question": "Vivre sans voiture. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 55,
+    "question": "Quelles sont les actions citoyennes (aide alimentaire, visite à des malades, projet écologique, etc.) que vous jugez admirables? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 56,
+    "question": "Trier ses déchets : tout le monde peut le faire. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 57,
+    "question": "Tout le monde peut réduire ses déchets. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 58,
+    "question": "Les parcs zoologiques ont-ils une utilité. Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 59,
+    "question": "La voiture est indispensable dans notre ville. Êtes vous d'accord avec cette affirmation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 60,
+    "question": "Il est nécessaire de limiter la circulation des voitures en ville. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 61,
+    "question": "Est-il possible de développer l'économie en préservant l'environnement ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 62,
+    "question": "On voit de plus en plus de produits bio dans les supermarchés. Selon vous, est-ce une bonne chose ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 63,
+    "question": "Est-il bon de mettre de plus en plus de produits bio dans les supermarchés ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 64,
+    "question": "Est-il possible de développer l'économie en préservant l'environnement ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 65,
+    "question": "Faut-il interdire l'utilisation des voitures dans les centres-villes? Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 66,
+    "question": "Consommer des produits bio est réservé aux personnes les plus riches. Êtes-vous d'accord?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 67,
+    "question": "Les transports en commun devraient être gratuits en ville. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 68,
+    "question": "Pour une personne âgée, il est plus facile de vivre en ville qu'à la campagne. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 69,
+    "question": "De plus en plus de personnes choisissent de devenir végétariennes. Que pensez-vous de ce mode d'alimentation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 70,
+    "question": "Est-ce que vous pensez qu'aujourd'hui on peut vivre sans voiture ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 71,
+    "question": "Quel est votre avis sur les mesures prises dans votre pays pour réduire la pollution ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 72,
+    "question": "On voit de plus en plus de produits bio dans les supermarchés.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 73,
+    "question": "Que pensez-vous du développement de l'agriculture biologique ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 74,
+    "question": "Est-il possible de développer l'économie en préservant l'environnement ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 75,
+    "question": "Le tourisme détruit certaines régions. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  }
+]

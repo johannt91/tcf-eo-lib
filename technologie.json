@@ -1,0 +1,692 @@
+[
+  {
+    "id": 1,
+    "question": "Quels impacts et quels risques peuvent avoir l'usage régulier des téléphones, des ordinateurs et des tablettes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 2,
+    "question": "Pensez-vous que les smartphones rendent les échanges plus simples ? Êtes-vous d'accord ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 3,
+    "question": "Selon vous, l'utilisation des réseaux sociaux fait-elle perdre un temps précieux ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 4,
+    "question": "De nos jours, grâce à Internet, les relations à distance peuvent-elles être aussi solides que les relations directes ? Partagez-vous cet avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 5,
+    "question": "Faites-vous confiance aux informations que vous consultez sur le web ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 6,
+    "question": "Quel média utilisez-vous le plus pour vous informer : les journaux, la radio, la télévision, Internet ou les réseaux sociaux ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 7,
+    "question": "D'après vous, Internet a-t-il changé les habitudes dans le monde du travail ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 8,
+    "question": "Quels impacts et quels risques peuvent avoir l'usage régulier des téléphones, des ordinateurs et des tablettes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 9,
+    "question": "La présence de caméras dans les lieux publics améliore la sécurité des personnes. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 10,
+    "question": "Pensez-vous que le téléphone portable personnel devrait être interdit au travail ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 11,
+    "question": "Est-il important d'apprendre à utiliser les nouvelles technologies (Internet, réseaux sociaux, etc.) dès l'enfance ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 12,
+    "question": "Peut-on se passer d'Internet dans la vie quotidienne ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 13,
+    "question": "Peut-on vivre aujourd'hui sans téléphone portable ? Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 14,
+    "question": "Le développement du télétravail en est une amélioration pour tous. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 15,
+    "question": "Pensez-vous qu'on puisse vivre aujourd'hui sans Internet ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 16,
+    "question": "L'utilisation d'Internet peut amener les personnes à se sentir seules ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 17,
+    "question": "De nos jours, grâce à Internet, les relations à distance peuvent-elles être aussi solides que les relations directes ? Partagez-vous cet avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 18,
+    "question": "De nos jours, certaines personnes décident de vivre sans téléphone portable. Quel est votre avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 19,
+    "question": "Certaines personnes préfèrent vivre sans se servir de la technologie (téléphone, Internet, ordinateur). Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 20,
+    "question": "L'utilisation d'Internet peut amener les personnes à se sentir seules ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 21,
+    "question": "Pensez-vous que l'exploration de l'espace est trop chère et qu'elle n'est pas nécessaire ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 22,
+    "question": "Est-il approprié d'offrir un téléphone portable à un enfant ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 23,
+    "question": "Certaines personnes préfèrent vivre sans se servir de la technologie (téléphone, Internet, ordinateur). Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 24,
+    "question": "Quels impacts et quels risques peuvent avoir l'usage régulier des téléphones, des ordinateurs et des tablettes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 25,
+    "question": "La présence de caméras dans les lieux publics permet-elle réellement d'améliorer la sécurité ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 26,
+    "question": "Pensez-vous que le travail à distance aide vraiment à mieux équilibrer la vie professionnelle et la vie privée ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 27,
+    "question": "Peut-on vraiment tout acheter sur Internet ? Qu'en dites-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 28,
+    "question": "Les outils digitaux aident à économiser du temps dans la vie de tous les jours. Partagez-vous cet avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 29,
+    "question": "Grâce aux réseaux sociaux, il est plus facile de se faire des connaissances et des amitiés. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 30,
+    "question": "Les parents devraient-ils permettre à leurs enfants d'être sur les réseaux sociaux ? Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 31,
+    "question": "Est-il important d'apprendre à utiliser les nouvelles technologies (Internet, réseaux sociaux, etc.) dès l'enfance ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 32,
+    "question": "Avec Internet, on reçoit plus d'informations. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 33,
+    "question": "Quels impacts et quels risques peuvent avoir l'usage régulier des téléphones, des ordinateurs et des tablettes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 34,
+    "question": "Aujourd'hui, beaucoup disent qu'on ne peut plus vivre sans la technologie. Quelle est votre opinion ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 35,
+    "question": "La présence de caméras dans les lieux publics permet-elle réellement d'améliorer la sécurité ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 36,
+    "question": "Pensez-vous que le travail à distance aide vraiment à mieux équilibrer la vie professionnelle et la vie privée ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 37,
+    "question": "Faites-vous confiance aux informations que vous consultez sur le web ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 38,
+    "question": "L'Internet rend les gens solitaires. Que pensez-vous de cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 39,
+    "question": "Avec Internet le monde est devenu un village. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 40,
+    "question": "Aujourd'hui, les enfants et les adolescents doivent avoir leur propre téléphone portable. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 41,
+    "question": "Pensez-vous qu'on puisse vivre aujourd'hui sans Internet ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 42,
+    "question": "L'utilisation d'Internet peut amener les personnes à se sentir seules ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 43,
+    "question": "Pensez-vous qu'il soit important que chacun puisse travailler depuis chez lui s'il le désire ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 44,
+    "question": "Pensez-vous qu'on puisse encore se passer du téléphone portable ? Qu'en dites-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 45,
+    "question": "Pensez-vous que les outils numériques nous aident à mieux gérer notre temps au quotidien ? Expliquez.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 46,
+    "question": "Internet a-t-il influencé la manière de travailler ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 47,
+    "question": "Peut-on vraiment tout acheter sur Internet ? Qu'en dites-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 48,
+    "question": "Pensez-vous que l'utilisation des réseaux sociaux empêche de se concentrer sur l'essentiel ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 49,
+    "question": "Pensez-vous qu'Internet a vraiment rapproché les gens partout dans le monde ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 50,
+    "question": "Pensez-vous que les outils numériques nous aident à mieux gérer notre temps au quotidien ? Expliquez.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 51,
+    "question": "Pensez-vous que, dans le futur, les nouvelles technologies pourront remplacer le travail humain ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 52,
+    "question": "On dit souvent qu'Internet a rendu le monde plus connecté, comme un petit village. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 53,
+    "question": "Internet rend-il la vie plus facile, selon vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 54,
+    "question": "Pensez-vous qu'Internet améliore notre quotidien ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 55,
+    "question": "Quels sont, selon vous, les impacts et les éventuels dangers d'une utilisation quotidienne des appareils électroniques comme les téléphones, les ordinateurs et les tablettes ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 56,
+    "question": "L'utilisation quotidienne des appareils électroniques comporte certains risques. Quels sont, selon vous, les principaux dangers associés à leur usage ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 57,
+    "question": "Avec le développement d'Internet, les frontières semblent s'effacer, transformant le monde en un « village global ». Dans quelle mesure partagez-vous cette vision ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 58,
+    "question": "Avec l'évolution des outils numériques, de nombreuses tâches du quotidien sont devenues plus rapides à réaliser. Partagez-vous cette opinion ? Donnez des exemples pour illustrer votre réponse.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 59,
+    "question": "Grâce aux outils numériques, les tâches de la vie quotidienne prennent moins de temps. Partagez-vous cet avis?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 60,
+    "question": "De nos jours, il est impossible de vivre sans technologie. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 61,
+    "question": "On est mieux informé grâce à Internet. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 62,
+    "question": "Les amitiés sur Internet ont-elles une base aussi solide que les amitiés familiales ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 63,
+    "question": "Les réseaux sociaux sont une perte de temps. Êtes vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 64,
+    "question": "Dans le futur, avec les nouvelles technologies, nous n'aurons plus besoin de travailler. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 65,
+    "question": "Avec Internet le monde est devenu un village. Êtes-vous d'accord?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 66,
+    "question": "Les voyages dans l'espace coûtent trop cher et sont inutiles. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 67,
+    "question": "Avec Internet le monde est devenu un village. Êtes-vous d'accord?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 68,
+    "question": "L'utilisation du téléphone portable au travail, qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 69,
+    "question": "Télétravail : Analysez les avantages et les défis du télétravail, notamment en termes de gestion du temps.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 70,
+    "question": "Discutez de l'impact des caméras de surveillance en milieu public sur la sécurité et la vie privée.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 71,
+    "question": "De nos jours, peut-on se passer de la télévision ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 72,
+    "question": "Le téléphone portable est-il indispensable selon vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 73,
+    "question": "De nos jours, beaucoup de personnes changent régulièrement de téléphone portable. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 74,
+    "question": "Les amitiés sur Internet ont-elles une base aussi solide que les amitiés familiales ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 75,
+    "question": "Les nouvelles technologies ont un impact positif sur notre société. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 76,
+    "question": "Les téléphones portables facilitent la communication. Etes-vous d'accord avec cette affirmation? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 77,
+    "question": "Utiliser les réseaux sociaux est une perte de temps. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 78,
+    "question": "Dans le futur, avec les nouvelles technologies, nous n'aurons plus besoin de travailler. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 79,
+    "question": "L'utilisation du téléphone portable au travail, Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 80,
+    "question": "À votre avis, peut-on vivre sans Internet ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 81,
+    "question": "Internet nous rend heureux. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 82,
+    "question": "Le téléphone portable est indispensable dans la vie. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 83,
+    "question": "Les enfants ne devraient pas utiliser Internet. Êtes-vous d'accord avec cette affirmation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 84,
+    "question": "De nos jours peut-on vivre sans télévision ? Pourquoi ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 85,
+    "question": "Avec Internet le monde est devenu un village. Êtes-vous d'accord ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 86,
+    "question": "Aujourd'hui, les enfants et les adolescents doivent avoir leur propre téléphone portable. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 87,
+    "question": "Grâce aux outils numériques, les tâches de la vie quotidienne prennent moins de temps. Partagez-vous cet avis ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 88,
+    "question": "Le téléphone portable personnel devrait être interdit au travail. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 89,
+    "question": "Nous utilisons tous les jours des appareils électroniques (ordinateurs, téléphones portables, tablettes, etc.). Selon vous, quels sont les risques liés à leur utilisation ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 90,
+    "question": "Les jeux vidéos sont dangereux. Qu'en pensez vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 91,
+    "question": "Parmi ces médias (journaux, radio, télévision, Internet, réseaux sociaux), lequel préférez-vous pour vous informer ? Expliquez votre choix.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 92,
+    "question": "Internet a changé les comportements au travail. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 93,
+    "question": "Certaines personnes choisissent de ne jamais regarder la télévision. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 94,
+    "question": "Les parents doivent laisser leurs enfants utiliser les réseaux sociaux ? Que pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 95,
+    "question": "Internet rend les gens solitaires. Que pensez-vous de cette affirmation?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 96,
+    "question": "Certaines personnes refusent de regarder les actualités diffusées à la télévision. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 97,
+    "question": "Les réseaux sociaux permettent de rencontrer de nouveaux amis plus facilement. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 98,
+    "question": "Il est facile de se passer de son téléphone portable. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 99,
+    "question": "L'usage des lettres et courriers écrits à la main semble être devenu obsolète de nos jours. Quelle est votre opinion sur ce sujet ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 100,
+    "question": "Est-il possible de réaliser tous ses achats en ligne ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 101,
+    "question": "On est mieux informé grâce à Internet. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 102,
+    "question": "Les téléphones portables facilitent la communication. Etes-vous d'accord avec cette affirmation? Pourquoi?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 103,
+    "question": "Les téléphones portables permettent-ils d'avoir la bonne information ? Êtes-vous d'accord?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 104,
+    "question": "Que pensez-vous de l'influence de la télévision sur les jeunes aujourd'hui?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 105,
+    "question": "Les réseaux sociaux rendent les gens solitaires. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 106,
+    "question": "Faut-il interdire aux enfants l'utilisation du téléphone portable ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 107,
+    "question": "Avec Internet, on vit mieux. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 108,
+    "question": "Le téléphone portable personnel devrait être interdit au travail. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 109,
+    "question": "Les voyages dans l'espace coûtent trop cher et sont inutiles. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 110,
+    "question": "Est-il possible de réaliser tous ses achats en ligne ? Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 111,
+    "question": "Les jeux vidéo participent au développement de l'enfant. Qu'en pensez-vous?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 112,
+    "question": "Est-ce que vous pensez qu'aujourd'hui on peut vivre sans voiture ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 113,
+    "question": "Parmi ces médias (journaux, radios, internet, réseaux sociaux...). Lequel préférez-vous ? Expliquez votre choix.",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 114,
+    "question": "Internet a changé le comportement au travail. Qu'en pensez-vous ?",
+    "answer": "",
+    "isAnswered": false
+  },
+  {
+    "id": 115,
+    "question": "Les téléphones portables facilitent la communication.",
+    "answer": "",
+    "isAnswered": false
+  }
+]
