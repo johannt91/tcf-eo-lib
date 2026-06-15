@@ -110,7 +110,11 @@ function clearDisplay() {
   questionEl.textContent = "";
 }
 
-document.getElementById("loadBtn").addEventListener("click", loadTopic);
+// load the topic when the select changes
+topicSelect.addEventListener("change", loadTopic);
+
+// auto-load the first topic
+window.addEventListener("DOMContentLoaded", loadTopic);
 
 document
   .getElementById("randomBtn")

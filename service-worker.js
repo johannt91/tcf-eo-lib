@@ -1,4 +1,4 @@
-const CACHE_NAME = "tcf-practice-v2";
+const CACHE_NAME = "tcf-practice-v3";
 
 const FILES_TO_CACHE = [
   "./",
