@@ -124,8 +124,4 @@ document.getElementById("correctBtn").addEventListener("click", () => {
   markCurrentQuestion(true);
 });
 
-document.getElementById("incorrectBtn").addEventListener("click", () => {
-  markCurrentQuestion(false);
-});
-
 document.getElementById("resetBtn").addEventListener("click", resetTopic);
