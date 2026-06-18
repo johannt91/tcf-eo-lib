@@ -85,6 +85,16 @@ button {
   background: #f2f2f2;
 }
 
+.hidden-question {
+  filter: blur(8px);
+  user-select: none;
+}
+
+.question-visible {
+  filter: none;
+  user-select: text;
+}
+
 @media (min-width: 700px) {
   body {
     padding: 40px;

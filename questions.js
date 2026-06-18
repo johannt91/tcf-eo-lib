@@ -1,10 +1,14 @@
 let questions = [];
 let currentQuestion = null;
 let currentTopic = null;
+let isQuestionVisible = false;
 
 const topicSelect = document.getElementById("topicSelect");
 const statusEl = document.getElementById("status");
 const questionEl = document.getElementById("question");
+
+const playBtn = document.getElementById("playBtn");
+const revealBtn = document.getElementById("revealBtn");
 
 async function loadTopic() {
   currentTopic = topicSelect.value;
@@ -46,7 +50,7 @@ function getAvailableQuestions() {
 
 function getRandomQuestion() {
   if (!currentTopic) {
-    statusEl.textContent = "Please load a topic first.";
+    statusEl.textContent = "Please select a topic first.";
     return;
   }
 
@@ -61,9 +65,33 @@ function getRandomQuestion() {
   const randomIndex = Math.floor(Math.random() * available.length);
   currentQuestion = available[randomIndex];
 
-  questionEl.textContent = currentQuestion.question;
+  hideQuestionText();
 
   statusEl.textContent = `${available.length} questions remaining in ${currentTopic}.`;
+}
+
+function hideQuestionText() {
+  isQuestionVisible = false;
+
+  questionEl.textContent =
+    "Question hidden. Click reveal to see it.";
+
+  questionEl.classList.add("hidden-question");
+  questionEl.classList.remove("question-visible");
+}
+
+function revealQuestion() {
+  if (!currentQuestion) {
+    statusEl.textContent = "Please get a random question first.";
+    return;
+  }
+
+  isQuestionVisible = true;
+
+  questionEl.textContent = currentQuestion.question;
+
+  questionEl.classList.remove("hidden-question");
+  questionEl.classList.add("question-visible");
 }
 
 function markCurrentQuestion(isAnswered) {
@@ -72,17 +100,13 @@ function markCurrentQuestion(isAnswered) {
     return;
   }
 
-  const question = questions.find((q) => q.id === currentQuestion.id);
+  const question = questions.find(
+    (q) => q.id === currentQuestion.id
+  );
 
   if (question) {
     question.isAnswered = isAnswered;
     saveProgress();
-  }
-
-  if (isAnswered) {
-    statusEl.textContent = "Marked as completed.";
-  } else {
-    statusEl.textContent = "Question kept in the practice pool.";
   }
 
   getRandomQuestion();
@@ -90,7 +114,7 @@ function markCurrentQuestion(isAnswered) {
 
 function resetTopic() {
   if (!currentTopic) {
-    statusEl.textContent = "Please load a topic first.";
+    statusEl.textContent = "Please select a topic first.";
     return;
   }
 
@@ -100,32 +124,49 @@ function resetTopic() {
   }));
 
   saveProgress();
+
   currentQuestion = null;
+
   clearDisplay();
 
-  statusEl.textContent = `Reset complete. ${questions.length} questions available in ${currentTopic}.`;
+  statusEl.textContent =
+    `Reset complete. ${questions.length} questions available in ${currentTopic}.`;
 }
 
 function clearDisplay() {
+  if ("speechSynthesis" in window) {
+    speechSynthesis.cancel();
+  }
+
   questionEl.textContent = "";
+
+  questionEl.classList.remove("hidden-question");
+  questionEl.classList.remove("question-visible");
 }
 
-// load the topic when the select changes
+// Topic selection
 topicSelect.addEventListener("change", loadTopic);
 
-// auto-load the first topic
-window.addEventListener("DOMContentLoaded", loadTopic);
+// Initial load
+window.addEventListener("DOMContentLoaded", () => {
+  loadTopic();
+});
 
+// Random question
 document
   .getElementById("randomBtn")
   .addEventListener("click", getRandomQuestion);
 
+// Reveal text
+revealBtn.addEventListener("click", revealQuestion);
+
+// Play audio
+playBtn.addEventListener("click", playQuestion);
+
+// Mark completed
 document.getElementById("correctBtn").addEventListener("click", () => {
   markCurrentQuestion(true);
 });
 
-document.getElementById("incorrectBtn").addEventListener("click", () => {
-  markCurrentQuestion(false);
-});
-
+// Reset topic
 document.getElementById("resetBtn").addEventListener("click", resetTopic);

@@ -25,28 +25,39 @@
         <option value="technologie">Technologie</option>
       </select>
 
+      <select id="voiceSelect">
+        <option value="google">Google Français</option>
+        <option value="thomas">Thomas</option>
+      </select>
+
       <button id="randomBtn">Random Question</button>
 
       <div class="card">
         <p id="status" class="status">Select a topic and click "Load Topic".</p>
 
-        <div id="question" class="question"></div>
+        <div id="question" class="question hidden-question">
+          Question hidden. Click reveal to see it.
+        </div>
 
         <div class="controls">
-          <button id="correctBtn" class="success">
-            ✅ I Answered This Well
-          </button>
-
-          <button id="incorrectBtn" class="danger">
-            ❌ Need More Practice
-          </button>
-
+          <button id="playBtn">🔊 Play Question</button>
+          <button id="revealBtn">👁 Reveal Text</button>
+          <button id="correctBtn" class="success">✅ Completed</button>
           <button id="resetBtn" class="secondary">Reset Progress</button>
+        </div>
+
+        <button id="showCompletedBtn">View Completed Bank</button>
+
+        <div id="completedBank" class="card" style="display: none">
+          <h2>Completed Question Bank</h2>
+          <div id="completedList"></div>
         </div>
       </div>
     </main>
 
-    <script src="questions.js"></script>
+    <script src="./speech.js"></script>
+    <script src="./questions.js"></script>
+    <script src="./completed-bank.js"></script>
 
     <script>
       if ("serviceWorker" in navigator) {
